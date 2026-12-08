@@ -41,6 +41,16 @@
       </div>
     </div>
     <script>
+      function bootNote(text) {
+        var n = document.getElementById('boot-note');
+        if (n) n.textContent = text;
+      }
+      window.addEventListener('error', function () {
+        bootNote('The game could not start in this browser. Try reloading, or a current Chrome, Safari or Firefox.');
+      });
+      window.addEventListener('unhandledrejection', function () {
+        bootNote('The game could not start in this browser. Try reloading, or a current Chrome, Safari or Firefox.');
+      });
       setTimeout(function () {
         var n = document.getElementById('boot-note');
         if (n) n.textContent = 'Still loading. If nothing appears, reload the page or try another browser.';
