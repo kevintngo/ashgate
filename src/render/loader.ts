@@ -1,0 +1,18 @@
+import { GLTFLoader, type GLTF } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+let loader: GLTFLoader | null = null;
+
+export function gltfLoader(): GLTFLoader {
+  if (!loader) {
+    loader = new GLTFLoader();
+    loader.setMeshoptDecoder(MeshoptDecoder);
+  }
+  return loader;
+}
+
+export function loadGltf(url: string): Promise<GLTF> {
+  return gltfLoader().loadAsync(url);
+}
+
+export type { GLTF };

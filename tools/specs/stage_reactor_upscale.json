@@ -1,0 +1,44 @@
+[
+ {
+  "name": "up_seedvr",
+  "endpoint": "fal-ai/seedvr/upscale/image",
+  "out": "art-src/stages/reactor/paint/upscale_test/seedvr.png",
+  "keep_json": true,
+  "input": {
+   "image_url": "@art-src/stages/reactor/paint/upscale_test/crop.png",
+   "upscale_mode": "factor",
+   "upscale_factor": 2,
+   "output_format": "png",
+   "noise_scale": 0.1,
+   "enable_safety_checker": false
+  }
+ },
+ {
+  "name": "up_topaz",
+  "endpoint": "fal-ai/topaz/upscale/image",
+  "out": "art-src/stages/reactor/paint/upscale_test/topaz.png",
+  "keep_json": true,
+  "input": {
+   "image_url": "@art-src/stages/reactor/paint/upscale_test/crop.png",
+   "model": "High Fidelity V2",
+   "upscale_factor": 2,
+   "output_format": "png",
+   "face_enhancement": false,
+   "enable_safety_checker": false
+  }
+ },
+ {
+  "name": "up_full",
+  "endpoint": "fal-ai/topaz/upscale/image",
+  "out": "art-src/stages/reactor/paint/paint_2x.png",
+  "keep_json": true,
+  "input": {
+   "image_url": "@art-src/stages/reactor/paint/finish_b.png",
+   "model": "High Fidelity V2",
+   "upscale_factor": 2,
+   "output_format": "png",
+   "face_enhancement": false,
+   "enable_safety_checker": false
+  }
+ }
+]

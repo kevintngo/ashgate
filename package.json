@@ -1,0 +1,34 @@
+{
+  "name": "ashgate",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ashgate: a turn-based RPG for the browser, real-time 3D characters in a painted reactor at night.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "sim": "tsx tools/sim/balance.ts",
+    "shot": "node tools/shot.mjs",
+    "shot:install": "PLAYWRIGHT_BROWSERS_PATH=0 playwright install chromium --no-shell",
+    "og": "node tools/og.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-condensed": "^5.3.1",
+    "@fontsource/krona-one": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "homepage": "https://kevintngo.github.io/ashgate/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevintngo/ashgate.git"
+  }
+}

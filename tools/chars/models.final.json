@@ -1,0 +1,107 @@
+{
+  "neri": {
+    "file": "models/neri.glb",
+    "label": "Neri",
+    "height": 1.72,
+    "radius": 0.32,
+    "color": "#8a5a3e",
+    "clips": { "idle": "idle", "walk": "walk", "run": "run", "attack": "attack", "cast": "cast", "guard": "guard", "hurt": "hurt", "ko": "ko", "victory": "victory" },
+    "marks": { "attack": 1.1, "cast": 0.85 },
+    "attach": { "weapon": {"bone": "RightHand", "p": [-0.86, 0.083, 0.0187], "r": [-1.5708, 0, -1.5708], "s": 1} },
+    "procedural": false
+  },
+  "glaive": {
+    "file": "models/glaive.glb",
+    "label": "Glaive",
+    "height": 2.0,
+    "radius": 0.05,
+    "color": "#b4b8bd",
+    "clips": { "idle": "idle" },
+    "procedural": false,
+    "prop": true
+  },
+  "trooper": {
+    "file": "models/trooper.glb",
+    "label": "Trooper",
+    "height": 1.8,
+    "radius": 0.36,
+    "color": "#3a3f47",
+    "clips": { "idle": "idle", "walk": "walk", "attack": "attack", "attack2": "attack2", "guard": "guard", "hurt": "hurt", "ko": "ko", "aim_in": "aim_in", "aim": "aim", "shoot": "shoot", "aim_fire": "aim_fire" },
+    "marks": { "attack": 0.77, "attack2": 1.07, "shoot": 0.42, "shoot_2": 0.53, "shoot_3": 0.64, "aim_fire": 0.22 },
+    "loops": ["idle", "walk", "guard", "aim"],
+    "attach": {
+      "weapon": {"bone": "RightHand", "p": [0.0168, 0.0681, 0.0545], "r": [-1.1188, -1.2448, -1.7421], "s": 1},
+      "muzzle": {"bone": "RightHand", "p": [-0.3625, 0.2627, 0.1664], "r": [0, 0, 0], "s": 1, "dir": [-0.9473, 0.2881, 0.1399]}
+    },
+    "procedural": false
+  },
+  "carbine": {
+    "file": "models/carbine.glb",
+    "label": "Carbine",
+    "height": 0.7,
+    "radius": 0.05,
+    "color": "#2c2f34",
+    "clips": { "idle": "idle" },
+    "attach": {
+      "muzzle": {"bone": "carbine", "p": [0, 0.092, 0.431], "r": [0, 0, 0], "s": 1, "dir": [0, 0, 1]},
+      "lamp": {"bone": "carbine", "p": [0, 0.064, 0.3875], "r": [0, 0, 0], "s": 1, "dir": [0, 0, 1]}
+    },
+    "procedural": false,
+    "prop": true
+  },
+  "drone": {
+    "file": "models/drone.glb",
+    "label": "Drone",
+    "height": 0.63,
+    "radius": 0.4,
+    "color": "#6a4a46",
+    "clips": { "shoot": "shoot" },
+    "marks": { "attack": 0.35, "attack2": 0.5, "shoot": 0.1 },
+    "attach": {
+      "muzzle": {"bone": "drone_gun", "p": [0, -0.076, 0.216], "r": [0, 0, 0], "s": 1, "dir": [0, 0, 1]},
+      "burner": {"bone": "drone_burner", "p": [0, -0.076, 0.1186], "r": [0, 0, 0], "s": 1, "dir": [0, 0, 1]}
+    },
+    "hover": 1.0,
+    "procedural": false
+  },
+  "crawler": {
+    "file": "models/crawler.glb",
+    "label": "Crawler",
+    "height": 0.85,
+    "radius": 0.55,
+    "color": "#4d5056",
+    "clips": { "idle": "idle", "walk": "walk", "attack": "attack", "guard": "guard", "hurt": "hurt", "ko": "ko" },
+    "marks": { "attack": 0.5 },
+    "procedural": false
+  },
+  "warden": {
+    "file": "models/warden.glb",
+    "label": "Warden",
+    "height": 3.4,
+    "radius": 1.0,
+    "color": "#2f343c",
+    "clips": { "idle": "idle", "walk": "walk", "dormant": "dormant", "wake": "wake", "attack": "attack", "attack2": "attack2", "cast": "cast", "hurt": "hurt", "ko": "ko" },
+    "marks": { "attack": 0.62, "attack2": 0.6, "cast": 0.7 },
+    "procedural": false
+  },
+  "crate": {
+    "file": "models/crate.glb",
+    "label": "Supply crate",
+    "height": 0.8,
+    "radius": 0.5,
+    "color": "#5b5f66",
+    "clips": { "idle": "idle", "open": "open" },
+    "procedural": false,
+    "prop": true
+  },
+  "crate_open": {
+    "file": "models/crate_open.glb",
+    "label": "Supply crate, open",
+    "height": 0.8,
+    "radius": 0.5,
+    "color": "#5b5f66",
+    "clips": { "idle": "idle" },
+    "procedural": false,
+    "prop": true
+  }
+}

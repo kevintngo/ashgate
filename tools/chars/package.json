@@ -1,0 +1,9 @@
+{
+  "name": "chars-tools",
+  "private": true,
+  "description": "Character pipeline tools (gltf-transform for meshopt + WebP). Separate from the game's package.json.",
+  "type": "module",
+  "dependencies": {
+    "@gltf-transform/cli": "^4.5.1"
+  }
+}

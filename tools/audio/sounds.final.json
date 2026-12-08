@@ -1,0 +1,382 @@
+{
+  "sfx": {
+    "ui_tap": {
+      "files": [
+        "sfx/ui_tap_1.mp3",
+        "sfx/ui_tap_2.mp3"
+      ],
+      "gain": 0.582
+    },
+    "ui_confirm": {
+      "files": [
+        "sfx/ui_confirm.mp3"
+      ],
+      "gain": 0.746
+    },
+    "ui_back": {
+      "files": [
+        "sfx/ui_back.mp3"
+      ],
+      "gain": 0.943
+    },
+    "ui_error": {
+      "files": [
+        "sfx/ui_error.mp3"
+      ],
+      "gain": 0.529
+    },
+    "step_metal": {
+      "files": [
+        "sfx/step_metal_1.mp3",
+        "sfx/step_metal_2.mp3",
+        "sfx/step_metal_3.mp3",
+        "sfx/step_metal_4.mp3"
+      ],
+      "gain": 0.309
+    },
+    "step_stone": {
+      "files": [
+        "sfx/step_stone_1.mp3",
+        "sfx/step_stone_2.mp3",
+        "sfx/step_stone_3.mp3",
+        "sfx/step_stone_4.mp3"
+      ],
+      "gain": 0.495
+    },
+    "step_wet": {
+      "files": [
+        "sfx/step_wet_1.mp3",
+        "sfx/step_wet_2.mp3",
+        "sfx/step_wet_3.mp3",
+        "sfx/step_wet_4.mp3"
+      ],
+      "gain": 0.276
+    },
+    "cache_open": {
+      "files": [
+        "sfx/cache_open.mp3"
+      ],
+      "gain": 0.557
+    },
+    "core_get": {
+      "files": [
+        "sfx/core_get.mp3"
+      ],
+      "gain": 0.917
+    },
+    "item_get": {
+      "files": [
+        "sfx/item_get.mp3"
+      ],
+      "gain": 0.412
+    },
+    "aid_heal": {
+      "files": [
+        "sfx/aid_heal.mp3"
+      ],
+      "gain": 0.494
+    },
+    "sign_read": {
+      "files": [
+        "sfx/sign_read.mp3"
+      ],
+      "gain": 0.465
+    },
+    "core_shutdown": {
+      "files": [
+        "sfx/core_shutdown.mp3"
+      ],
+      "gain": 0.572
+    },
+    "battle_wipe": {
+      "files": [
+        "sfx/battle_wipe.mp3"
+      ],
+      "gain": 0.44
+    },
+    "turn_hero": {
+      "files": [
+        "sfx/turn_hero.mp3"
+      ],
+      "gain": 0.441
+    },
+    "strike_swing": {
+      "files": [
+        "sfx/strike_swing_1.mp3",
+        "sfx/strike_swing_2.mp3"
+      ],
+      "gain": 0.399
+    },
+    "strike_hit": {
+      "files": [
+        "sfx/strike_hit_1.mp3",
+        "sfx/strike_hit_2.mp3",
+        "sfx/strike_hit_3.mp3"
+      ],
+      "gain": 0.696
+    },
+    "strike_crit": {
+      "files": [
+        "sfx/strike_crit.mp3"
+      ],
+      "gain": 0.76
+    },
+    "timing_clean": {
+      "files": [
+        "sfx/timing_clean.mp3"
+      ],
+      "gain": 0.95
+    },
+    "timing_perfect": {
+      "files": [
+        "sfx/timing_perfect.mp3"
+      ],
+      "gain": 0.792
+    },
+    "parry": {
+      "files": [
+        "sfx/parry.mp3"
+      ],
+      "gain": 0.881
+    },
+    "parry_perfect": {
+      "files": [
+        "sfx/parry_perfect.mp3"
+      ],
+      "gain": 0.95
+    },
+    "guard_up": {
+      "files": [
+        "sfx/guard_up.mp3"
+      ],
+      "gain": 0.457
+    },
+    "hurt_hero": {
+      "files": [
+        "sfx/hurt_hero.mp3"
+      ],
+      "gain": 0.894
+    },
+    "art_fire": {
+      "files": [
+        "sfx/art_fire.mp3"
+      ],
+      "gain": 0.992
+    },
+    "art_wind": {
+      "files": [
+        "sfx/art_wind.mp3"
+      ],
+      "gain": 0.527
+    },
+    "art_frost": {
+      "files": [
+        "sfx/art_frost.mp3"
+      ],
+      "gain": 0.626
+    },
+    "art_mend": {
+      "files": [
+        "sfx/art_mend.mp3"
+      ],
+      "gain": 0.419
+    },
+    "art_volt": {
+      "files": [
+        "sfx/art_volt_1.mp3",
+        "sfx/art_volt_2.mp3"
+      ],
+      "gain": 0.898
+    },
+    "flow_gain": {
+      "files": [
+        "sfx/flow_gain.mp3"
+      ],
+      "gain": 0.926
+    },
+    "break": {
+      "files": [
+        "sfx/break.mp3"
+      ],
+      "gain": 0.754
+    },
+    "foe_hit": {
+      "files": [
+        "sfx/foe_hit_1.mp3",
+        "sfx/foe_hit_2.mp3"
+      ],
+      "gain": 0.65
+    },
+    "foe_ko": {
+      "files": [
+        "sfx/foe_ko.mp3"
+      ],
+      "gain": 0.684
+    },
+    "trooper_burst": {
+      "files": [
+        "sfx/trooper_burst_1.mp3",
+        "sfx/trooper_burst_2.mp3",
+        "sfx/trooper_burst_3.mp3"
+      ],
+      "gain": 0.489
+    },
+    "trooper_aimed": {
+      "files": [
+        "sfx/trooper_aimed_1.mp3",
+        "sfx/trooper_aimed_2.mp3"
+      ],
+      "gain": 0.786
+    },
+    "drone_shot": {
+      "files": [
+        "sfx/drone_shot_1.mp3",
+        "sfx/drone_shot_2.mp3",
+        "sfx/drone_shot_3.mp3"
+      ],
+      "gain": 0.751
+    },
+    "ricochet": {
+      "files": [
+        "sfx/ricochet_1.mp3",
+        "sfx/ricochet_2.mp3",
+        "sfx/ricochet_3.mp3"
+      ],
+      "gain": 0.579
+    },
+    "gun_aim": {
+      "files": [
+        "sfx/gun_aim.mp3"
+      ],
+      "gain": 0.409
+    },
+    "cases": {
+      "files": [
+        "sfx/cases.mp3"
+      ],
+      "gain": 0.481
+    },
+    "bullet_hit": {
+      "files": [
+        "sfx/bullet_hit.mp3"
+      ],
+      "gain": 0.689
+    },
+    "drone_burn": {
+      "files": [
+        "sfx/drone_burn.mp3"
+      ],
+      "gain": 0.509
+    },
+    "crawler_attack": {
+      "files": [
+        "sfx/crawler_attack.mp3"
+      ],
+      "gain": 0.74
+    },
+    "crawler_guard": {
+      "files": [
+        "sfx/crawler_guard.mp3"
+      ],
+      "gain": 0.307
+    },
+    "boss_wake": {
+      "files": [
+        "sfx/boss_wake.mp3"
+      ],
+      "gain": 0.662
+    },
+    "boss_ram": {
+      "files": [
+        "sfx/boss_ram.mp3"
+      ],
+      "gain": 0.834
+    },
+    "boss_vent": {
+      "files": [
+        "sfx/boss_vent.mp3"
+      ],
+      "gain": 0.441
+    },
+    "boss_shutters": {
+      "files": [
+        "sfx/boss_shutters.mp3"
+      ],
+      "gain": 0.617
+    },
+    "boss_overload_tick": {
+      "files": [
+        "sfx/boss_overload_tick.mp3"
+      ],
+      "gain": 0.446
+    },
+    "boss_overload": {
+      "files": [
+        "sfx/boss_overload.mp3"
+      ],
+      "gain": 0.865
+    },
+    "surge_ready": {
+      "files": [
+        "sfx/surge_ready.mp3"
+      ],
+      "gain": 0.333
+    },
+    "surge_cast": {
+      "files": [
+        "sfx/surge_cast.mp3"
+      ],
+      "gain": 0.665
+    },
+    "levelup": {
+      "files": [
+        "sfx/levelup.mp3"
+      ],
+      "gain": 0.527
+    },
+    "victory": {
+      "files": [
+        "sfx/victory.mp3"
+      ],
+      "gain": 0.47
+    },
+    "defeat": {
+      "files": [
+        "sfx/defeat.mp3"
+      ],
+      "gain": 0.528
+    }
+  },
+  "music": {
+    "title": {
+      "file": "music/title.mp3",
+      "gain": 0.634,
+      "loop": true
+    },
+    "field": {
+      "file": "music/field.mp3",
+      "gain": 0.533,
+      "loop": true
+    },
+    "battle": {
+      "file": "music/battle.mp3",
+      "gain": 0.671,
+      "loop": true
+    },
+    "boss": {
+      "file": "music/boss.mp3",
+      "gain": 0.71,
+      "loop": true
+    },
+    "victory": {
+      "file": "music/victory.mp3",
+      "gain": 0.75,
+      "loop": false
+    },
+    "amb_field": {
+      "file": "music/amb_field.mp3",
+      "gain": 0.284,
+      "loop": true
+    }
+  }
+}

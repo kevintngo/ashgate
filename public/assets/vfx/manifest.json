@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "sheets": {
+    "explosion_big": {
+      "file": "explosion_big.webp",
+      "size": [
+        2040,
+        2040
+      ],
+      "grid": [
+        5,
+        5
+      ],
+      "frames": 25,
+      "fps": 7.5,
+      "blend": "premul",
+      "loop": false,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Explosion02HD",
+      "bytes": 684586,
+      "note": "A big fire explosion: white core, rolling fire, black smoke. Blaze, the Overload, the Warden dying."
+    },
+    "explosion_fire": {
+      "file": "explosion_fire.webp",
+      "size": [
+        2040,
+        2040
+      ],
+      "grid": [
+        6,
+        6
+      ],
+      "frames": 36,
+      "fps": 10.9,
+      "blend": "premul",
+      "loop": false,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Explosion00",
+      "bytes": 473684,
+      "note": "A fiery burst with little smoke: secondary blasts, machine deaths, shells of fire."
+    },
+    "explosion_smoky": {
+      "file": "explosion_smoky.webp",
+      "size": [
+        1020,
+        1020
+      ],
+      "grid": [
+        5,
+        5
+      ],
+      "frames": 25,
+      "fps": 7.5,
+      "blend": "premul",
+      "loop": false,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Explosion01",
+      "bytes": 202426,
+      "note": "A dirty explosion that turns quickly into dark smoke."
+    },
+    "smoke_burst": {
+      "file": "smoke_burst.webp",
+      "size": [
+        1020,
+        1020
+      ],
+      "grid": [
+        5,
+        5
+      ],
+      "frames": 25,
+      "fps": 7.5,
+      "blend": "premul",
+      "loop": false,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Explosion01-nofire",
+      "bytes": 178820,
+      "note": "Black billowing smoke thrown out by a blast (no fire)."
+    },
+    "fire_loop": {
+      "file": "fire_loop.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "fps": 30,
+      "blend": "add",
+      "loop": true,
+      "alpha": "premultiplied",
+      "source": "unity-labs/FireBall02",
+      "bytes": 111534,
+      "note": "A churning ball of flame, loopable: flame jets, burning, gathering fire."
+    },
+    "flame": {
+      "file": "flame.webp",
+      "size": [
+        1536,
+        768
+      ],
+      "grid": [
+        16,
+        4
+      ],
+      "frames": 64,
+      "fps": 30,
+      "blend": "premul",
+      "loop": true,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Flame02",
+      "bytes": 333884,
+      "note": "A standing flame, loopable: fire left burning on the deck, a burn on a fighter."
+    },
+    "wisp": {
+      "file": "wisp.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "fps": 30,
+      "blend": "premul",
+      "loop": true,
+      "alpha": "premultiplied",
+      "source": "unity-labs/WispySmoke01",
+      "bytes": 291520,
+      "note": "Thin curling smoke, loopable: steam, vapour, frost mist, smoke trails."
+    },
+    "cloud": {
+      "file": "cloud.webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "grid": [
+        8,
+        8
+      ],
+      "frames": 64,
+      "fps": 30,
+      "blend": "premul",
+      "loop": true,
+      "alpha": "premultiplied",
+      "source": "unity-labs/Cloud01",
+      "bytes": 266168,
+      "note": "A dense rolling puff, loopable: dust, cold fog, steam billows."
+    },
+    "misc": {
+      "file": "misc.webp",
+      "size": [
+        1024,
+        768
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "frames": 11,
+      "fps": 0,
+      "blend": "premul",
+      "loop": false,
+      "alpha": "premultiplied",
+      "source": "ashgate/procedural",
+      "bytes": 120864,
+      "note": "Our own: glows, muzzle flashes, the dust ring, floor decals (scorch, embers, frost, cracks).",
+      "cells": {
+        "glow": 0,
+        "core": 1,
+        "muzzle_side0": 2,
+        "muzzle_side1": 3,
+        "muzzle_side2": 4,
+        "muzzle_front": 5,
+        "dust_ring": 6,
+        "scorch": 7,
+        "embers": 8,
+        "frost": 9,
+        "crack": 10
+      }
+    }
+  },
+  "noise": {
+    "file": "noise.webp",
+    "size": [
+      256,
+      256
+    ],
+    "bytes": 87610,
+    "note": "Tileable fractal noise, four octave sets in r, g, b, a (not premultiplied)."
+  },
+  "totalBytes": 2751096
+}

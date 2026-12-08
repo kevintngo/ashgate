@@ -1,0 +1,46 @@
+[
+ {
+  "name": "part_volt_lead_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/parts/volt_lead_t1.mp3",
+  "input": {
+   "text": "A fast rising crackle and sizzle of high-voltage static electricity building up: sharp electric crackling getting louder and denser for half a second, then it stops, realistic.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "part_volt_lead_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/parts/volt_lead_t2.mp3",
+  "input": {
+   "text": "A fast rising crackle and sizzle of high-voltage static electricity building up: sharp electric crackling getting louder and denser for half a second, then it stops, realistic.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "part_volt_lead_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/parts/volt_lead_t3.mp3",
+  "input": {
+   "text": "A fast rising crackle and sizzle of high-voltage static electricity building up: sharp electric crackling getting louder and denser for half a second, then it stops, realistic.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "part_volt_lead_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/parts/volt_lead_t4.mp3",
+  "input": {
+   "text": "A fast rising crackle and sizzle of high-voltage static electricity building up: sharp electric crackling getting louder and denser for half a second, then it stops, realistic.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ }
+]

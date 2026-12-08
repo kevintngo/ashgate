@@ -1,0 +1,74 @@
+[
+ {
+  "name": "amb_amb_field_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t1.mp3",
+  "input": {
+   "text": "Continuous dark industrial ambience inside a vast deep shaft: distant heavy machinery thrumming steadily, a soft hiss of steam from a vent, slow drips falling into a puddle close by, and a low wind moving through the huge open shaft, dark and steady.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "amb_amb_field_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t2.mp3",
+  "input": {
+   "text": "Continuous dark industrial ambience inside a vast deep shaft: distant heavy machinery thrumming steadily, a soft hiss of steam from a vent, slow drips falling into a puddle close by, and a low wind moving through the huge open shaft, dark and steady.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "amb_amb_field_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t3.mp3",
+  "input": {
+   "text": "Continuous night ambience outside a huge industrial reactor high above a city: a deep steady machinery hum, a soft hiss of steam from vents, slow drips into a puddle close by, wind moving past steel railings, and the far-off low hum of a big city spread out below, dark and steady.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "amb_amb_field_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t4.mp3",
+  "input": {
+   "text": "Continuous night ambience outside a huge industrial reactor high above a city: a deep steady machinery hum, a soft hiss of steam from vents, slow drips into a puddle close by, wind moving past steel railings, and the far-off low hum of a big city spread out below, dark and steady.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "amb_amb_field_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t5.mp3",
+  "input": {
+   "text": "Continuous, calm night ambience high on the outside of a huge industrial reactor above a city: a deep, soft, steady machinery hum and a low, gentle wind, with the faint, far-off hum of a city far below. Dark, smooth and even, nothing sudden. No dripping, no hissing steam, no high-pitched tones, no metallic pings, no clanks, no beeps.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "amb_amb_field_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/amb/amb_field_t6.mp3",
+  "input": {
+   "text": "Continuous, calm night ambience high on the outside of a huge industrial reactor above a city: a deep, soft, steady machinery hum and a low, gentle wind, with the faint, far-off hum of a city far below. Dark, smooth and even, nothing sudden. No dripping, no hissing steam, no high-pitched tones, no metallic pings, no clanks, no beeps.",
+   "duration_seconds": 30,
+   "loop": true,
+   "prompt_influence": 0.45,
+   "output_format": "mp3_44100_192"
+  }
+ }
+]

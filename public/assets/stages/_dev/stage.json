@@ -1,0 +1,489 @@
+{
+  "id": "_dev",
+  "kind": "field",
+  "paint": {
+    "file": "paint.webp",
+    "half": "paint@half.webp",
+    "size": [
+      3072,
+      2304
+    ],
+    "tiles": {
+      "scale": 2,
+      "cols": 3,
+      "rows": 3,
+      "pattern": "tiles/paint_{col}_{row}.webp"
+    }
+  },
+  "geometry": "stage.glb",
+  "camera": {
+    "position": [
+      0.0,
+      26.6361,
+      38.7063
+    ],
+    "quaternion": [
+      -0.275637,
+      0.0,
+      0.0,
+      0.961262
+    ],
+    "fovY": 27.58173,
+    "near": 0.5,
+    "far": 400.0
+  },
+  "light": {
+    "sunDir": [
+      -0.37352,
+      0.66913,
+      -0.64245
+    ],
+    "sunColor": "#e6f1ff",
+    "sunIntensity": 1.5,
+    "skyColor": "#3a5f78",
+    "groundColor": "#2a2622",
+    "ambientIntensity": 0.7,
+    "shadowOpacity": 0.5,
+    "shadowTint": "#060d16"
+  },
+  "lamps": [
+    {
+      "p": [
+        10.1,
+        4.7,
+        5.0
+      ],
+      "color": "#ffb45a",
+      "intensity": 3.2,
+      "radius": 9.5
+    },
+    {
+      "p": [
+        -6.0,
+        5.2,
+        -9.2
+      ],
+      "color": "#ffb45a",
+      "intensity": 3.0,
+      "radius": 8.5
+    },
+    {
+      "p": [
+        11.6,
+        4.9,
+        -12.0
+      ],
+      "color": "#d4e6ff",
+      "intensity": 2.0,
+      "radius": 7.0
+    },
+    {
+      "p": [
+        -9.0,
+        4.2,
+        -9.0
+      ],
+      "color": "#bfe4ff",
+      "intensity": 1.6,
+      "radius": 5.5
+    },
+    {
+      "p": [
+        -8.2,
+        0.9,
+        6.0
+      ],
+      "color": "#bfe4ff",
+      "intensity": 2.0,
+      "radius": 4.5
+    },
+    {
+      "p": [
+        -5.4,
+        0.9,
+        6.6
+      ],
+      "color": "#bfe4ff",
+      "intensity": 1.8,
+      "radius": 4.0
+    }
+  ],
+  "masks": {
+    "water": "mask_water.webp",
+    "glow": "mask_glow.webp",
+    "steam": "mask_steam.webp",
+    "key": "mask_key.webp"
+  },
+  "overlays": [
+    {
+      "file": "ov_column_3.webp",
+      "rect": [
+        2107,
+        869,
+        157,
+        427
+      ],
+      "anchor": [
+        6.5,
+        2.1,
+        -1.8
+      ],
+      "note": "column 3 has no occluder: this overlay alone hides what walks behind it"
+    }
+  ],
+  "occlusion": {
+    "file": "occ.png",
+    "size": [
+      1536,
+      1152
+    ],
+    "note": "only the railing: it has no occ mesh"
+  },
+  "reflect": {
+    "y": 0.004,
+    "strength": 0.4
+  },
+  "points": {
+    "spawn_start": {
+      "p": [
+        8.4,
+        0.0,
+        6.6
+      ],
+      "yaw": -1.9937
+    },
+    "sign_1": {
+      "p": [
+        9.2,
+        0.0,
+        2.4
+      ],
+      "yaw": 1.5708
+    },
+    "enc_1": {
+      "p": [
+        1.0,
+        0.0,
+        4.2
+      ],
+      "yaw": -1.5708
+    },
+    "cache_1": {
+      "p": [
+        -9.0,
+        0.0,
+        -3.0
+      ],
+      "yaw": 1.5708
+    },
+    "font": {
+      "p": [
+        -8.6,
+        1.5,
+        -9.3
+      ],
+      "yaw": 3.1416
+    },
+    "cache_2": {
+      "p": [
+        -9.2,
+        1.5,
+        -7.0
+      ],
+      "yaw": 1.5708
+    },
+    "sign_2": {
+      "p": [
+        -5.0,
+        1.5,
+        -9.4
+      ],
+      "yaw": 3.1416
+    },
+    "enc_2": {
+      "p": [
+        2.0,
+        1.5,
+        -5.3
+      ],
+      "yaw": -1.5708
+    },
+    "enc_3": {
+      "p": [
+        7.6,
+        1.5,
+        -8.9
+      ],
+      "yaw": 0.0
+    },
+    "cache_3": {
+      "p": [
+        9.1,
+        1.5,
+        -9.2
+      ],
+      "yaw": -1.5708
+    },
+    "enc_4": {
+      "p": [
+        3.4,
+        3.0,
+        -13.1
+      ],
+      "yaw": -1.5708
+    },
+    "sign_3": {
+      "p": [
+        6.2,
+        3.0,
+        -13.4
+      ],
+      "yaw": 3.1416
+    },
+    "boss_stand": {
+      "p": [
+        8.9,
+        3.0,
+        -12.0
+      ],
+      "yaw": -1.5708
+    },
+    "lever": {
+      "p": [
+        9.3,
+        3.0,
+        -13.4
+      ],
+      "yaw": 3.1416
+    },
+    "ground_front": {
+      "p": [
+        1.0,
+        0.0,
+        6.6
+      ],
+      "yaw": 3.1416
+    },
+    "in_puddle": {
+      "p": [
+        -0.6,
+        0.0,
+        6.3
+      ],
+      "yaw": 0.2915
+    },
+    "by_pools": {
+      "p": [
+        -6.8,
+        -0.0,
+        4.6
+      ],
+      "yaw": -0.4636
+    },
+    "flood_pool": {
+      "p": [
+        8.6,
+        0.0,
+        5.2
+      ],
+      "yaw": -1.2793
+    },
+    "dark_gap": {
+      "p": [
+        4.6,
+        -0.0,
+        7.1
+      ],
+      "yaw": 0.0
+    },
+    "stair_side": {
+      "p": [
+        -7.6,
+        0.0,
+        -1.2
+      ],
+      "yaw": 1.5708
+    },
+    "stair_mid": {
+      "p": [
+        -5.5,
+        0.8,
+        -1.8
+      ],
+      "yaw": 3.1416
+    },
+    "terrace_a": {
+      "p": [
+        -7.5,
+        1.5,
+        -7.0
+      ],
+      "yaw": 1.5708
+    },
+    "behind_rail": {
+      "p": [
+        1.6,
+        1.5,
+        -4.62
+      ],
+      "yaw": 0.0
+    },
+    "rail_front": {
+      "p": [
+        1.6,
+        0.0,
+        -3.4
+      ],
+      "yaw": 0.0
+    },
+    "arch_front": {
+      "p": [
+        -1.2,
+        1.5,
+        -5.6
+      ],
+      "yaw": 3.1416
+    },
+    "arch_behind": {
+      "p": [
+        -1.2,
+        1.5,
+        -8.9
+      ],
+      "yaw": 0.0
+    },
+    "pillar_behind": {
+      "p": [
+        -2.7,
+        1.5,
+        -8.3
+      ],
+      "yaw": 0.0
+    },
+    "under_flood": {
+      "p": [
+        -6.0,
+        1.5,
+        -8.6
+      ],
+      "yaw": 0.0
+    },
+    "ramp_mid": {
+      "p": [
+        4.5,
+        2.25,
+        -8.0
+      ],
+      "yaw": 3.1416
+    },
+    "terrace_b": {
+      "p": [
+        6.0,
+        3.0,
+        -12.0
+      ],
+      "yaw": 0.0
+    },
+    "col_front": {
+      "p": [
+        3.0,
+        0.0,
+        2.6
+      ],
+      "yaw": 0.0
+    },
+    "col_behind": {
+      "p": [
+        3.0,
+        0.0,
+        -0.25
+      ],
+      "yaw": 0.0
+    },
+    "col3_behind": {
+      "p": [
+        6.5,
+        -0.0,
+        -3.1
+      ],
+      "yaw": 0.0
+    }
+  },
+  "paths": {
+    "patrol_1": [
+      [
+        1.0,
+        0.0,
+        4.2
+      ],
+      [
+        -4.6,
+        -0.0,
+        4.2
+      ]
+    ],
+    "patrol_2": [
+      [
+        2.0,
+        1.5,
+        -5.3
+      ],
+      [
+        -2.8,
+        1.5,
+        -5.3
+      ]
+    ],
+    "patrol_3": [
+      [
+        7.6,
+        1.5,
+        -8.9
+      ],
+      [
+        7.6,
+        1.5,
+        -5.2
+      ]
+    ],
+    "patrol_4": [
+      [
+        3.4,
+        3.0,
+        -13.1
+      ],
+      [
+        0.9,
+        3.0,
+        -13.1
+      ]
+    ]
+  },
+  "zones": [
+    {
+      "id": "gate",
+      "p": [
+        7.0,
+        3.0,
+        -11.8
+      ],
+      "r": 1.3
+    }
+  ],
+  "views": {
+    "landscape": {
+      "heroFrac": 0.24
+    },
+    "portrait": {
+      "heroFrac": 0.15
+    },
+    "desktop": {
+      "heroFrac": 0.2
+    },
+    "ref": [
+      0.0,
+      0.0,
+      2.0
+    ]
+  }
+}

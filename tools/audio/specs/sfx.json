@@ -1,0 +1,2796 @@
+[
+ {
+  "name": "sfx_ui_tap_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_tap_t1.mp3",
+  "input": {
+   "text": "A single tiny soft click of a small metal toggle switch, close, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_tap_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_tap_t2.mp3",
+  "input": {
+   "text": "A single tiny soft click of a small metal toggle switch, close, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_tap_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_tap_t3.mp3",
+  "input": {
+   "text": "A single tiny soft click of a small metal toggle switch, close, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_confirm_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_confirm_t1.mp3",
+  "input": {
+   "text": "A small relay clicking shut, followed by the soft click of a little valve opening with a tiny puff of air, gentle and mechanical, close, very short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_confirm_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_confirm_t2.mp3",
+  "input": {
+   "text": "A small relay clicking shut, followed by the soft click of a little valve opening with a tiny puff of air, gentle and mechanical, close, very short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_back_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_back_t1.mp3",
+  "input": {
+   "text": "A small metal switch flicked back off with a soft muted click, gentle and mechanical, close, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_back_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_back_t2.mp3",
+  "input": {
+   "text": "A small metal switch flicked back off with a soft muted click, gentle and mechanical, close, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_error_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_error_t1.mp3",
+  "input": {
+   "text": "Two dull muted clicks of a stuck relay, low and soft, mechanical, close, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ui_error_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ui_error_t2.mp3",
+  "input": {
+   "text": "Two dull muted clicks of a stuck relay, low and soft, mechanical, close, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_metal_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_metal_t1.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of heavy buckled diving boots on a steel grating catwalk, a hollow metallic clank with a slight rattle of the grating on each step, one step every second, close, dry.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_metal_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_metal_t2.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of heavy buckled diving boots on a steel grating catwalk, a hollow metallic clank with a slight rattle of the grating on each step, one step every second, close, dry.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_stone_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_stone_t1.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of a light leather boot on smooth hard stone that is slightly damp, one step every second, close, dry, no reverb.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_stone_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_stone_t2.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of a light leather boot on smooth hard stone that is slightly damp, one step every second, close, dry, no reverb.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_wet_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_wet_t1.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of heavy buckled boots splashing through shallow rain puddles on a concrete floor, a small splash on each step, one step every second, close, dry.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_step_wet_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/step_wet_t2.mp3",
+  "input": {
+   "text": "Four slow separate footsteps of heavy buckled boots splashing through shallow rain puddles on a concrete floor, a small splash on each step, one step every second, close, dry.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cache_open_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cache_open_t1.mp3",
+  "input": {
+   "text": "A pressurised steel strongbox unsealing: a heavy metal latch clunks open and compressed air hisses out loudly from the seal in a short sharp burst, then the heavy lid creaks up.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cache_open_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cache_open_t2.mp3",
+  "input": {
+   "text": "A pressurised steel strongbox unsealing: a heavy metal latch clunks open and compressed air hisses out loudly from the seal in a short sharp burst, then the heavy lid creaks up.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cache_open_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cache_open_t3.mp3",
+  "input": {
+   "text": "A steel supply crate opening: two heavy metal latches flipped open one after the other, clack, clack, then the lid rising smoothly on a gas strut with a soft pneumatic hiss, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cache_open_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cache_open_t4.mp3",
+  "input": {
+   "text": "A steel supply crate opening: two heavy metal latches flipped open one after the other, clack, clack, then the lid rising smoothly on a gas strut with a soft pneumatic hiss, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t1.mp3",
+  "input": {
+   "text": "A pearl lifted out of a shell: a soft wet click, then a warm glowing tone of a rubbed wine glass swelling up with a breathy watery shimmer, magical, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t2.mp3",
+  "input": {
+   "text": "A pearl lifted out of a shell: a soft wet click, then a warm glowing tone of a rubbed wine glass swelling up with a breathy watery shimmer, magical, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t3.mp3",
+  "input": {
+   "text": "A faceted crystal pushed into a steel socket: a firm metallic click as it seats, then a short, bright, resonant electric hum that swells and fades, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t4.mp3",
+  "input": {
+   "text": "A faceted crystal pushed into a steel socket: a firm metallic click as it seats, then a short, bright, resonant electric hum that swells and fades, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t5.mp3",
+  "input": {
+   "text": "A faceted crystal pushed firmly into a steel socket: a solid metallic click as it locks, then a short, soft electrical hum like a small transformer powering up, swelling for half a second and fading, no ringing tone.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_get_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_get_t6.mp3",
+  "input": {
+   "text": "A faceted crystal pushed firmly into a steel socket: a solid metallic click as it locks, then a short, soft electrical hum like a small transformer powering up, swelling for half a second and fading, no ringing tone.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_item_get_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/item_get_t1.mp3",
+  "input": {
+   "text": "Picking up a small corked glass bottle of spring water: a soft clink of glass on shell and the water sloshing inside, short.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_item_get_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/item_get_t2.mp3",
+  "input": {
+   "text": "Picking up a small corked glass bottle of spring water: a soft clink of glass on shell and the water sloshing inside, short.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_aid_heal_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/aid_heal_t1.mp3",
+  "input": {
+   "text": "A warm glowing electric hum swelling smoothly, with a soft airy shimmer flowing upward like warm light filling a glass vessel, then a gentle rising lift, calm and restorative.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_aid_heal_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/aid_heal_t2.mp3",
+  "input": {
+   "text": "A warm glowing electric hum swelling smoothly, with a soft airy shimmer flowing upward like warm light filling a glass vessel, then a gentle rising lift, calm and restorative.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_aid_heal_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/aid_heal_t3.mp3",
+  "input": {
+   "text": "A wall-mounted first-aid station: a short pneumatic hiss of an injector, then a soft warm swell of a gentle electric hum rising and settling, calm and restorative.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_aid_heal_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/aid_heal_t4.mp3",
+  "input": {
+   "text": "A wall-mounted first-aid station: a short pneumatic hiss of an injector, then a soft warm swell of a gentle electric hum rising and settling, calm and restorative.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_sign_read_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/sign_read_t1.mp3",
+  "input": {
+   "text": "A single small metallic tick of a fingernail tapping a thin steel notice plate, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_sign_read_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/sign_read_t2.mp3",
+  "input": {
+   "text": "A single small metallic tick of a fingernail tapping a thin steel notice plate, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_sign_read_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/sign_read_t3.mp3",
+  "input": {
+   "text": "A single soft, dull knock of a knuckle on a thick enamelled steel sign, muted and dead with no ringing, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_sign_read_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/sign_read_t4.mp3",
+  "input": {
+   "text": "A single soft, dull knock of a knuckle on a thick enamelled steel sign, muted and dead with no ringing, dry, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_shutdown_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_shutdown_t1.mp3",
+  "input": {
+   "text": "A huge reactor shutting down: a heavy steel lever thrown with a loud clunk, then a vast turbine winding down, a long deep whine slowly descending in pitch, steam venting in a long hiss, the machinery slowing and settling into quiet.",
+   "duration_seconds": 10.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_core_shutdown_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/core_shutdown_t2.mp3",
+  "input": {
+   "text": "A huge reactor shutting down: a heavy steel lever thrown with a loud clunk, then a vast turbine winding down, a long deep whine slowly descending in pitch, steam venting in a long hiss, the machinery slowing and settling into quiet.",
+   "duration_seconds": 10.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t1.mp3",
+  "input": {
+   "text": "A fast bright airy sweep that rises and blooms open, a soft warm whoosh of light passing by, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t2.mp3",
+  "input": {
+   "text": "A fast bright airy sweep that rises and blooms open, a soft warm whoosh of light passing by, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t3.mp3",
+  "input": {
+   "text": "A fast steel blade slash sweeping across, a sharp swish with a bright metallic shing of the edge and a low heavy thump at the end, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t4.mp3",
+  "input": {
+   "text": "A fast steel blade slash sweeping across, a sharp swish with a bright metallic shing of the edge and a low heavy thump at the end, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t5.mp3",
+  "input": {
+   "text": "A fast steel blade slash sweeping across: a sharp airy swish with a short, dry, gritty scrape of steel that stops dead, then a low heavy thump, no ringing tone, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_battle_wipe_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/battle_wipe_t6.mp3",
+  "input": {
+   "text": "A fast steel blade slash sweeping across: a sharp airy swish with a short, dry, gritty scrape of steel that stops dead, then a low heavy thump, no ringing tone, under one second.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_turn_hero_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/turn_hero_t1.mp3",
+  "input": {
+   "text": "A soft quick airy swish with a small wet tap on a shell, a gentle cue, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_turn_hero_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/turn_hero_t2.mp3",
+  "input": {
+   "text": "A soft quick airy swish with a small wet tap on a shell, a gentle cue, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t1.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t2.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t3.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t4.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t5.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t6.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_swing_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_swing_t7.mp3",
+  "input": {
+   "text": "A huge heavy two-handed polearm swung hard through the air: a deep, forceful, fast whoosh with real weight behind it, cinematic game weapon swing, short.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t1.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t2.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t3.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t4.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t5.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t6.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t7.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t8.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_hit_t9",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_hit_t9.mp3",
+  "input": {
+   "text": "A massive two-handed polearm blade smashing into heavy steel body armour: a huge, deep, bass-heavy punch with a hard metallic crunch and a burst of debris, cinematic game combat impact, tight, dry and powerful.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t1.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t2.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t3.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t4.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t5.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t6.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t7.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t8.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_strike_crit_t9",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/strike_crit_t9.mp3",
+  "input": {
+   "text": "A devastating critical blow of a giant steel blade splitting thick armour plate: an enormous deep boom, a violent tearing metal crunch and a sharp crack as shards scatter, cinematic game critical hit, huge, dry and punchy.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_clean_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_clean_t1.mp3",
+  "input": {
+   "text": "A crisp small glassy tick, a fingernail flicking the rim of a thin glass, bright and very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_clean_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_clean_t2.mp3",
+  "input": {
+   "text": "A crisp small glassy tick, a fingernail flicking the rim of a thin glass, bright and very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_perfect_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_perfect_t1.mp3",
+  "input": {
+   "text": "A crisp, bright, tight metallic tick of a small steel latch snapping shut, with a quick warm airy swell after it, very short and clean.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_perfect_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_perfect_t2.mp3",
+  "input": {
+   "text": "A crisp, bright, tight metallic tick of a small steel latch snapping shut, with a quick warm airy swell after it, very short and clean.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_perfect_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_perfect_t3.mp3",
+  "input": {
+   "text": "A crisp, bright metallic tick of a small steel latch snapping shut, followed at once by a short, clearly audible warm airy whoosh that swells and fades within half a second, clean.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_timing_perfect_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/timing_perfect_t4.mp3",
+  "input": {
+   "text": "A crisp, bright metallic tick of a small steel latch snapping shut, followed at once by a short, clearly audible warm airy whoosh that swells and fades within half a second, clean.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t1.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t2.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t3.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t4.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t5.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_t6.mp3",
+  "input": {
+   "text": "A heavy steel blade knocking aside a powerful strike: a loud, hard clash of thick steel on steel with a spray of sparks and a short gritty scrape, dull and dry, cut off at once, cinematic game parry.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t1.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t2.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t3.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t4.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t5.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_parry_perfect_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/parry_perfect_t6.mp3",
+  "input": {
+   "text": "A crisp bright clash of a steel blade knocking aside a heavy steel claw, a clean ringing scrape of steel on steel that is cut short, with a tiny hiss, short.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t1.mp3",
+  "input": {
+   "text": "Bracing a long steel pipe haft to block: a firm metallic thump, the clank of a heavy brass shoulder plate and a quick creak of leather, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t2.mp3",
+  "input": {
+   "text": "Bracing a long steel pipe haft to block: a firm metallic thump, the clank of a heavy brass shoulder plate and a quick creak of leather, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t3.mp3",
+  "input": {
+   "text": "Bracing a long steel pipe haft to block: a firm, dull, muted thump of wrapped metal, the dead, short clank of a heavy shoulder plate and a quick creak of leather, with no ringing, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t4.mp3",
+  "input": {
+   "text": "Bracing a long steel pipe haft to block: a firm, dull, muted thump of wrapped metal, the dead, short clank of a heavy shoulder plate and a quick creak of leather, with no ringing, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t5.mp3",
+  "input": {
+   "text": "Bracing to block: a firm, heavy, muffled thud of a padded leather shoulder guard and a gloved grip tightening on a cloth-wrapped haft, a short creak of thick leather, dull and soft, no metal, no ringing, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_guard_up_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/guard_up_t6.mp3",
+  "input": {
+   "text": "Bracing to block: a firm, heavy, muffled thud of a padded leather shoulder guard and a gloved grip tightening on a cloth-wrapped haft, a short creak of thick leather, dull and soft, no metal, no ringing, short.",
+   "duration_seconds": 0.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t1.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t2.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t3.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t4.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t5.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_hurt_hero_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/hurt_hero_t6.mp3",
+  "input": {
+   "text": "A heavy impact on leather and steel armour: a deep padded body thud with a sharp crack of an armour plate and a short breathy grunt of effort, close, punchy and dry, game sound effect.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t1.mp3",
+  "input": {
+   "text": "A rising hot shimmer of intense heat building fast, then a searing, blinding bloom of white-hot light bursting outward with a roaring whoosh, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t2.mp3",
+  "input": {
+   "text": "A rising hot shimmer of intense heat building fast, then a searing, blinding bloom of white-hot light bursting outward with a roaring whoosh, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t3.mp3",
+  "input": {
+   "text": "A hot roaring burst of fire: a fast deep whoosh of flame igniting and blasting outward with one smooth powerful roar, then gone, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t4.mp3",
+  "input": {
+   "text": "A hot roaring burst of fire: a fast deep whoosh of flame igniting and blasting outward with one smooth powerful roar, then gone, short.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t5.mp3",
+  "input": {
+   "text": "A real fire explosion outdoors on a steel deck: a quick sharp intake of air, then a deep, heavy, body-felt detonation of fuel, a rolling roar of flame that burns down quickly with a brief crackle, and small debris pattering onto the steel, realistic, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t6.mp3",
+  "input": {
+   "text": "A real fire explosion outdoors on a steel deck: a quick sharp intake of air, then a deep, heavy, body-felt detonation of fuel, a rolling roar of flame that burns down quickly with a brief crackle, and small debris pattering onto the steel, realistic, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t7.mp3",
+  "input": {
+   "text": "A real fire explosion outdoors on a steel deck: a quick sharp intake of air, then a deep, heavy, body-felt detonation of fuel, a rolling roar of flame that burns down quickly with a brief crackle, and small debris pattering onto the steel, realistic, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t8.mp3",
+  "input": {
+   "text": "A real fire explosion outdoors on a steel deck: a quick sharp intake of air, then a deep, heavy, body-felt detonation of fuel, a rolling roar of flame that burns down quickly with a brief crackle, and small debris pattering onto the steel, realistic, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t9",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t9.mp3",
+  "input": {
+   "text": "A big fuel-tank explosion outdoors on a steel deck at night, heard from a safe distance: a short rush of air drawn in, then one deep, heavy, low boom you feel in your chest, a rolling roar of burning fuel that dies down quickly with a faint crackle of flames, and chunks of metal debris clattering onto the steel, realistic, big, deep and heavy, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t10",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t10.mp3",
+  "input": {
+   "text": "A big fuel-tank explosion outdoors on a steel deck at night, heard from a safe distance: a short rush of air drawn in, then one deep, heavy, low boom you feel in your chest, a rolling roar of burning fuel that dies down quickly with a faint crackle of flames, and chunks of metal debris clattering onto the steel, realistic, big, deep and heavy, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t11",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t11.mp3",
+  "input": {
+   "text": "A big fuel-tank explosion outdoors on a steel deck at night, heard from a safe distance: a short rush of air drawn in, then one deep, heavy, low boom you feel in your chest, a rolling roar of burning fuel that dies down quickly with a faint crackle of flames, and chunks of metal debris clattering onto the steel, realistic, big, deep and heavy, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_fire_t12",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_fire_t12.mp3",
+  "input": {
+   "text": "A big fuel-tank explosion outdoors on a steel deck at night, heard from a safe distance: a short rush of air drawn in, then one deep, heavy, low boom you feel in your chest, a rolling roar of burning fuel that dies down quickly with a faint crackle of flames, and chunks of metal debris clattering onto the steel, realistic, big, deep and heavy, about one and a half seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_wind_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_wind_t1.mp3",
+  "input": {
+   "text": "A deep, cold, falling hush: a low airy swell that sinks downward and drags, a heavy muffled whoosh dimming into a cold rumble, eerie, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_wind_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_wind_t2.mp3",
+  "input": {
+   "text": "A deep, cold, falling hush: a low airy swell that sinks downward and drags, a heavy muffled whoosh dimming into a cold rumble, eerie, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_wind_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_wind_t3.mp3",
+  "input": {
+   "text": "A hard rushing gust of wind sweeping fast across from one side to the other, a powerful roaring whoosh of air, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_wind_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_wind_t4.mp3",
+  "input": {
+   "text": "A hard rushing gust of wind sweeping fast across from one side to the other, a powerful roaring whoosh of air, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_frost_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_frost_t1.mp3",
+  "input": {
+   "text": "A bright hard crack like a block of stone splitting open, sharp and powerful, with a short metallic ringing edge and a bright rising whoosh, short.",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_frost_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_frost_t2.mp3",
+  "input": {
+   "text": "A bright hard crack like a block of stone splitting open, sharp and powerful, with a short metallic ringing edge and a bright rising whoosh, short.",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_frost_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_frost_t3.mp3",
+  "input": {
+   "text": "A fast freeze: a quick rising crisp hiss of ice forming, then a sharp hard crack and a crunchy shatter of thick ice breaking apart, dry, short.",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_frost_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_frost_t4.mp3",
+  "input": {
+   "text": "A fast freeze: a quick rising crisp hiss of ice forming, then a sharp hard crack and a crunchy shatter of thick ice breaking apart, dry, short.",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t1.mp3",
+  "input": {
+   "text": "A soft warm swell of gentle light: a slow rising airy hum that blooms and settles, calm and healing, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t2.mp3",
+  "input": {
+   "text": "A soft warm swell of gentle light: a slow rising airy hum that blooms and settles, calm and healing, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t3.mp3",
+  "input": {
+   "text": "Healing: a soft warm swell of breathy air with a low, gentle hum underneath, rising slowly and settling, calm, short, with no ringing tones.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t4.mp3",
+  "input": {
+   "text": "Healing: a soft warm swell of breathy air with a low, gentle hum underneath, rising slowly and settling, calm, short, with no ringing tones.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t5.mp3",
+  "input": {
+   "text": "Healing: a soft, warm, breathy whoosh of air that rises slowly and settles, like a long calm exhale, with a deep, soft, low rumble underneath, gentle, no tones, no notes, no chimes, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_mend_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_mend_t6.mp3",
+  "input": {
+   "text": "Healing: a soft, warm, breathy whoosh of air that rises slowly and settles, like a long calm exhale, with a deep, soft, low rumble underneath, gentle, no tones, no notes, no chimes, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t1.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t2.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t3.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t4.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t5.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t6.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t7.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t8.mp3",
+  "input": {
+   "text": "A real lightning strike just a few metres away, outdoors on a wet steel deck at night: a short rising electrical crackle and sizzle for a third of a second, then an immediate, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a little hiss of steam off the wet steel, realistic, about two seconds.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t9",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t9.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t10",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t10.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t11",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t11.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t12",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t12.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t13",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t13.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t14",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t14.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t15",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t15.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_art_volt_t16",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/art_volt_t16.mp3",
+  "input": {
+   "text": "Lightning striking a wet steel deck a few metres away at night, in this order: first a fast rising crackle and sizzle of static electricity building up for half a second, then a sudden, extremely close thunder crack, a sharp tearing snap with a heavy low boom under it, then a short rolling rumble and a hiss of steam off the wet steel, realistic.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_flow_gain_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/flow_gain_t1.mp3",
+  "input": {
+   "text": "A single tiny bright tick of a brass gauge needle clicking up a notch, with a short soft warm hum, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_flow_gain_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/flow_gain_t2.mp3",
+  "input": {
+   "text": "A single tiny bright tick of a brass gauge needle clicking up a notch, with a short soft warm hum, very short.",
+   "duration_seconds": 0.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t1.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t2.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t3.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t4.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t5.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_break_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/break_t6.mp3",
+  "input": {
+   "text": "An enemy's armoured guard shattering: a huge deep slam, thick armour plate cracking apart and splintering, heavy pieces dropping onto steel, cinematic game impact, powerful and dry.",
+   "duration_seconds": 1.3,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t1.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t2.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t3.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t4.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t5.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t6.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t7.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_hit_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_hit_t8.mp3",
+  "input": {
+   "text": "A blast of force slamming into an armoured body: a deep punchy thump with a hard crack and a short burst of pressure, cinematic game impact, tight, dry and heavy.",
+   "duration_seconds": 0.9,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t1.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t2.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t3.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t4.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t5.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_foe_ko_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/foe_ko_t6.mp3",
+  "input": {
+   "text": "A heavily armoured enemy crashing down onto a steel deck: a heavy body slam, armour plates and gear clattering, then a short hiss as it goes still, weighty and final.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t1.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t2.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t3.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t4.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t5.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_burst_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_burst_t6.mp3",
+  "input": {
+   "text": "A three-round burst from a short military carbine fired outdoors on a steel deck at night: three tight, fast, punchy gunshots within half a second, then a short echo off steel walls, realistic, dry, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_aimed_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_aimed_t1.mp3",
+  "input": {
+   "text": "One single heavy rifle shot fired outdoors on a steel deck at night: a deep, powerful, punchy crack with a long rolling echo off steel structures, realistic, one shot only.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_aimed_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_aimed_t2.mp3",
+  "input": {
+   "text": "One single heavy rifle shot fired outdoors on a steel deck at night: a deep, powerful, punchy crack with a long rolling echo off steel structures, realistic, one shot only.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_aimed_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_aimed_t3.mp3",
+  "input": {
+   "text": "One single heavy rifle shot fired outdoors on a steel deck at night: a deep, powerful, punchy crack with a long rolling echo off steel structures, realistic, one shot only.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_trooper_aimed_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/trooper_aimed_t4.mp3",
+  "input": {
+   "text": "One single heavy rifle shot fired outdoors on a steel deck at night: a deep, powerful, punchy crack with a long rolling echo off steel structures, realistic, one shot only.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t1.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t2.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t3.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t4.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t5.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t6.mp3",
+  "input": {
+   "text": "A small hovering security drone firing its twin light guns: a quick, sharp double snap of two small-calibre shots, light and mechanical, with a tiny metallic clack, realistic, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t7.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t8.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t9",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t9.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t10",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t10.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t11",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t11.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t12",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t12.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t13",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t13.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_shot_t14",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_shot_t14.mp3",
+  "input": {
+   "text": "Two light small-calibre gunshots fired a split second apart outdoors on a steel deck at night: two sharp, dry, real firearm cracks, thinner and lighter than a rifle, with a tiny mechanical clack and a very short echo, real recording, very short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t1.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t2.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t3.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t4.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t5.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_ricochet_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/ricochet_t6.mp3",
+  "input": {
+   "text": "A bullet glancing off a steel blade: a hard, dry metallic spang and a short whizzing zip as it flies off, with a spit of sparks, short, no ringing tone.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_gun_aim_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/gun_aim_t1.mp3",
+  "input": {
+   "text": "A short carbine being raised to the shoulder: a quick rustle of webbing, the clack of the stock, then a tiny electric servo whir and a small click as a sight switches on, quiet, short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_gun_aim_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/gun_aim_t2.mp3",
+  "input": {
+   "text": "A short carbine being raised to the shoulder: a quick rustle of webbing, the clack of the stock, then a tiny electric servo whir and a small click as a sight switches on, quiet, short.",
+   "duration_seconds": 0.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cases_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cases_t1.mp3",
+  "input": {
+   "text": "Two or three spent bullet cases dropping onto a steel deck and skittering briefly: small, dry metallic clicks and a short rattle, quiet, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_cases_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/cases_t2.mp3",
+  "input": {
+   "text": "Two or three spent bullet cases dropping onto a steel deck and skittering briefly: small, dry metallic clicks and a short rattle, quiet, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t1.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t2.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t3.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t4.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t5.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_bullet_hit_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/bullet_hit_t6.mp3",
+  "input": {
+   "text": "A bullet punching into body armour at close range: a hard, deep, punchy thwack with a sharp snap, dry and heavy.",
+   "duration_seconds": 0.7,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_burn_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_burn_t1.mp3",
+  "input": {
+   "text": "A jet of scalding steam blasting from a small copper vent, a sharp loud hiss with sputtering boiling water, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_burn_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_burn_t2.mp3",
+  "input": {
+   "text": "A jet of scalding steam blasting from a small copper vent, a sharp loud hiss with sputtering boiling water, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_burn_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_burn_t3.mp3",
+  "input": {
+   "text": "A short jet of flame from a small gas burner nozzle: a quick ignition and a roaring hiss of fire, cut off quickly, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_drone_burn_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/drone_burn_t4.mp3",
+  "input": {
+   "text": "A short jet of flame from a small gas burner nozzle: a quick ignition and a roaring hiss of fire, cut off quickly, short.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t1.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t2.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t3.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t4.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t5.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t6.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t7",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t7.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_attack_t8",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_attack_t8.mp3",
+  "input": {
+   "text": "A heavy industrial robot lunging: a fast hydraulic surge, then a massive steel claw slamming down hard on steel plate with a deep boom and a crunch, powerful and dry.",
+   "duration_seconds": 1.1,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_guard_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_guard_t1.mp3",
+  "input": {
+   "text": "A big hermit crab pulling back into a heavy copper pressure tank: a scraping hollow metallic rumble, then the clack of a claw sealing the opening.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_guard_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_guard_t2.mp3",
+  "input": {
+   "text": "A big hermit crab pulling back into a heavy copper pressure tank: a scraping hollow metallic rumble, then the clack of a claw sealing the opening.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_guard_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_guard_t3.mp3",
+  "input": {
+   "text": "Heavy riveted armour plates clamping shut with a solid metallic clank, over a short rising electric servo motor whine, short.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_crawler_guard_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/crawler_guard_t4.mp3",
+  "input": {
+   "text": "Heavy riveted armour plates clamping shut with a solid metallic clank, over a short rising electric servo motor whine, short.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_wake_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_wake_t1.mp3",
+  "input": {
+   "text": "A colossal steel machine waking: heavy pistons starting to pump, steam hissing from many valves, huge riveted plates groaning, a deep rising mechanical rumble.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_wake_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_wake_t2.mp3",
+  "input": {
+   "text": "A colossal steel machine waking: heavy pistons starting to pump, steam hissing from many valves, huge riveted plates groaning, a deep rising mechanical rumble.",
+   "duration_seconds": 4.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t1.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t2.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t3.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t4.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t5.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_ram_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_ram_t6.mp3",
+  "input": {
+   "text": "A giant armoured machine ramming at full speed: a short rising mechanical roar, then an enormous crushing steel collision with a deep boom that shakes the room, cinematic, huge and dry.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_vent_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_vent_t1.mp3",
+  "input": {
+   "text": "A huge industrial steam vent blasting open, a broad roaring hiss of high-pressure steam with rattling metal valves, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_vent_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_vent_t2.mp3",
+  "input": {
+   "text": "A huge industrial steam vent blasting open, a broad roaring hiss of high-pressure steam with rattling metal valves, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_shutters_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_shutters_t1.mp3",
+  "input": {
+   "text": "Heavy steel shutters on a huge machine slamming open one after another, loud metal clangs and grinding, with a blast of hissing steam, powerful.",
+   "duration_seconds": 2.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_shutters_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_shutters_t2.mp3",
+  "input": {
+   "text": "Heavy steel shutters on a huge machine slamming open one after another, loud metal clangs and grinding, with a blast of hissing steam, powerful.",
+   "duration_seconds": 2.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_tick_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_tick_t1.mp3",
+  "input": {
+   "text": "A large capacitor charging: a low electronic whine climbing steadily in pitch for one second, then one heavy relay clunk, mechanical and ominous.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_tick_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_tick_t2.mp3",
+  "input": {
+   "text": "A large capacitor charging: a low electronic whine climbing steadily in pitch for one second, then one heavy relay clunk, mechanical and ominous.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_tick_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_tick_t3.mp3",
+  "input": {
+   "text": "A big electrical capacitor bank charging: a low synthetic electric hum that clearly rises in pitch and grows louder for one second, then one heavy mechanical relay clunk that cuts it off, ominous.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_tick_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_tick_t4.mp3",
+  "input": {
+   "text": "A big electrical capacitor bank charging: a low synthetic electric hum that clearly rises in pitch and grows louder for one second, then one heavy mechanical relay clunk that cuts it off, ominous.",
+   "duration_seconds": 1.2,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_t1.mp3",
+  "input": {
+   "text": "A moment of silence, then a huge dark impact: a colossal deep boom of a great machine striking down in the dark, a heavy low rumble trailing away.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_t2.mp3",
+  "input": {
+   "text": "A moment of silence, then a huge dark impact: a colossal deep boom of a great machine striking down in the dark, a heavy low rumble trailing away.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_t3.mp3",
+  "input": {
+   "text": "One huge energy cannon blast: a deep charged thump and a heavy roaring discharge of raw power that slams out and ends quickly, very powerful, a single shot.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_boss_overload_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/boss_overload_t4.mp3",
+  "input": {
+   "text": "One huge energy cannon blast: a deep charged thump and a heavy roaring discharge of raw power that slams out and ends quickly, very powerful, a single shot.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_surge_ready_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/surge_ready_t1.mp3",
+  "input": {
+   "text": "Power gathering: a deep warm swell of pressure rising and holding, a soft glowing hum with a bright glassy glint at the top, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_surge_ready_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/surge_ready_t2.mp3",
+  "input": {
+   "text": "Power gathering: a deep warm swell of pressure rising and holding, a soft glowing hum with a bright glassy glint at the top, short.",
+   "duration_seconds": 1.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_surge_cast_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/surge_cast_t1.mp3",
+  "input": {
+   "text": "Three big sweeping cuts of a long steel polearm in quick succession, each a heavy powerful whoosh with a ringing metallic shing of the blade, the last one the strongest.",
+   "duration_seconds": 2.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_surge_cast_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/surge_cast_t2.mp3",
+  "input": {
+   "text": "Three big sweeping cuts of a long steel polearm in quick succession, each a heavy powerful whoosh with a ringing metallic shing of the blade, the last one the strongest.",
+   "duration_seconds": 2.4,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t1.mp3",
+  "input": {
+   "text": "A quick rising harp glissando over a warm upward rush of water and air, uplifting, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t2.mp3",
+  "input": {
+   "text": "A quick rising harp glissando over a warm upward rush of water and air, uplifting, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t3",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t3.mp3",
+  "input": {
+   "text": "A quick warm upward rush of air rising into a soft, swelling analogue synth pad chord that blooms and settles, uplifting and bright but smooth, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t4",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t4.mp3",
+  "input": {
+   "text": "A quick warm upward rush of air rising into a soft, swelling analogue synth pad chord that blooms and settles, uplifting and bright but smooth, short.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t5",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t5.mp3",
+  "input": {
+   "text": "A quick warm upward whoosh of rushing air with a deep, soft rising hum underneath, like a big machine smoothly powering up, uplifting, short, no musical notes.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_levelup_t6",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/levelup_t6.mp3",
+  "input": {
+   "text": "A quick warm upward whoosh of rushing air with a deep, soft rising hum underneath, like a big machine smoothly powering up, uplifting, short, no musical notes.",
+   "duration_seconds": 1.6,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_victory_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/victory_t1.mp3",
+  "input": {
+   "text": "A slow bloom of warm light: a soft warm swell of air and a glowing hum rising and opening out, then settling, uplifting, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_victory_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/victory_t2.mp3",
+  "input": {
+   "text": "A slow bloom of warm light: a soft warm swell of air and a glowing hum rising and opening out, then settling, uplifting, short.",
+   "duration_seconds": 1.8,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_defeat_t1",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/defeat_t1.mp3",
+  "input": {
+   "text": "A deep slow sinking whoosh as the light drains away, a warm hum sagging down into a muffled low rumble that fades into darkness, somber, short.",
+   "duration_seconds": 2.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ },
+ {
+  "name": "sfx_defeat_t2",
+  "endpoint": "elevenlabs/sound-effects/v3",
+  "out": "art-src/audio/sfx/defeat_t2.mp3",
+  "input": {
+   "text": "A deep slow sinking whoosh as the light drains away, a warm hum sagging down into a muffled low rumble that fades into darkness, somber, short.",
+   "duration_seconds": 2.5,
+   "prompt_influence": 0.55,
+   "output_format": "mp3_44100_192"
+  }
+ }
+]

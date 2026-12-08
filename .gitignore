@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+.vite/
+__pycache__/
+*.pyc
+*.blend1
+*.blend@
+test-results/
+playwright-report/
+art-src/
+trailer/
+concept/*.png
+tools/audio/screen/
+tools/specs/.uploads.json
+tools/chars/tripo_state.json
+PROMPT.md

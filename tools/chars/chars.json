@@ -1,0 +1,2741 @@
+{
+  "neri_preview": {
+    "rig": "art-src/chars/tripo/neri_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 1.72,
+    "tex": 2048,
+    "clips": {
+      "idle": {
+        "src": "neri_a_idle"
+      },
+      "walk": {
+        "src": "neri_a_walk"
+      },
+      "run": {
+        "src": "neri_a_run"
+      },
+      "slash": {
+        "src": "neri_a_slash"
+      },
+      "golf": {
+        "src": "neri_a_golf"
+      },
+      "shovel": {
+        "src": "neri_a_shovel"
+      },
+      "box_01": {
+        "src": "neri_a_box_01"
+      },
+      "cast_a_spell": {
+        "src": "neri_a_cast_a_spell"
+      },
+      "hit_to_body_01": {
+        "src": "neri_a_hit_to_body_01"
+      },
+      "hit_to_body_02": {
+        "src": "neri_a_hit_to_body_02"
+      },
+      "hit_to_head": {
+        "src": "neri_a_hit_to_head"
+      },
+      "fall": {
+        "src": "neri_a_fall"
+      },
+      "defeat_03": {
+        "src": "neri_a_defeat_03"
+      },
+      "victory_celebration": {
+        "src": "neri_a_victory_celebration"
+      },
+      "lift_heavy": {
+        "src": "neri_a_lift_heavy"
+      },
+      "angry_01": {
+        "src": "neri_a_angry_01"
+      },
+      "standing_relax": {
+        "src": "neri_a_standing_relax"
+      },
+      "sit": {
+        "src": "neri_a_sit"
+      }
+    }
+  },
+  "neri": {
+    "rig": "art-src/chars/tripo/neri_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 1.72,
+    "tex": 2048,
+    "clips": {
+      "idle": {
+        "src": "neri_a_idle",
+        "find_loop": [
+          3.5,
+          7.0
+        ],
+        "loop": true,
+        "hold": "grip"
+      },
+      "walk": {
+        "src": "neri_a_walk",
+        "loop": true,
+        "inplace": true,
+        "hold": "carry",
+        "hold_weight": 1.0,
+        "face": "mean"
+      },
+      "run": {
+        "src": "neri_a_run",
+        "loop": true,
+        "inplace": true,
+        "hold": "carry_run",
+        "hold_weight": 1.0,
+        "face": "mean"
+      },
+      "attack": {
+        "src": "neri_a_slash",
+        "t": [
+          0.6,
+          4.4
+        ],
+        "speed": 1.4,
+        "ik": [
+          {
+            "hand": "LeftHand",
+            "on_weapon": -0.28,
+            "env": [
+              [
+                0.9,
+                0
+              ],
+              [
+                1.08,
+                1
+              ],
+              [
+                1.75,
+                1
+              ],
+              [
+                2.2,
+                0
+              ]
+            ]
+          }
+        ],
+        "hold": "grip",
+        "hold_weight": [
+          [
+            0,
+            1
+          ],
+          [
+            0.12,
+            1
+          ],
+          [
+            0.48,
+            0
+          ],
+          [
+            2.15,
+            0
+          ],
+          [
+            2.6,
+            1
+          ]
+        ]
+      },
+      "cast": {
+        "src": "neri_a_cast_a_spell",
+        "t": [
+          0.5,
+          4.8
+        ],
+        "speed": 1.3,
+        "hold": "grip",
+        "hold_weight": 1.0
+      },
+      "hurt": {
+        "src": "neri_a_hit_to_body_02",
+        "hold": "grip",
+        "hold_weight": 1.0
+      },
+      "ko": {
+        "src": "neri_a_defeat_03",
+        "t": [
+          0.0,
+          4.2
+        ],
+        "ground": "ramp",
+        "hold": "grip",
+        "hold_weight": [
+          [
+            0,
+            1
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            1.0,
+            0
+          ]
+        ],
+        "hand": {
+          "axes": {
+            "X": [
+              -0.62,
+              -0.77,
+              0.22
+            ],
+            "Y": [
+              0,
+              0,
+              1
+            ]
+          },
+          "env": [
+            [
+              2.2,
+              0
+            ],
+            [
+              3.1,
+              1
+            ]
+          ]
+        },
+        "ground_ramp": [
+          2.3,
+          3.2
+        ]
+      },
+      "victory": {
+        "src": "neri_a_victory_celebration",
+        "loop": true,
+        "hold": "grip",
+        "hold_weight": [
+          [
+            0,
+            1
+          ],
+          [
+            0.45,
+            1
+          ],
+          [
+            0.85,
+            0
+          ],
+          [
+            4.0,
+            0
+          ],
+          [
+            4.5,
+            1
+          ]
+        ]
+      },
+      "guard": {
+        "build": [
+          [
+            0,
+            "guard"
+          ],
+          [
+            1.2,
+            "guard_b"
+          ],
+          [
+            2.4,
+            "guard"
+          ]
+        ],
+        "loop": true,
+        "ground": true
+      }
+    },
+    "poses": {
+      "grip": {
+        "base": "src:neri_a_idle@0",
+        "rot": {
+          "RightArm": [
+            -12,
+            0,
+            -8
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -40
+          ]
+        },
+        "hand_target": {
+          "bone": "RightHand",
+          "point": [
+            -0.26,
+            -0.12,
+            0.9
+          ],
+          "axes": {
+            "X": [
+              0,
+              -0.17,
+              0.985
+            ],
+            "Y": [
+              0,
+              -0.985,
+              -0.17
+            ]
+          },
+          "twist_share": 0.5
+        }
+      },
+      "guard": {
+        "base": "idle@0",
+        "rot": {
+          "LeftUpLeg": [
+            28,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            22,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -50,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -44,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            22,
+            0,
+            0
+          ],
+          "RightFoot": [
+            22,
+            0,
+            0
+          ],
+          "Spine": [
+            10,
+            0,
+            0
+          ],
+          "Spine1": [
+            6,
+            0,
+            0
+          ],
+          "RightArm": [
+            10,
+            0,
+            -40
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -40
+          ],
+          "LeftArm": [
+            -10,
+            0,
+            55
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            70
+          ]
+        },
+        "ik": [
+          {
+            "hand": "RightHand",
+            "point": [
+              -0.18,
+              -0.28,
+              1.18
+            ],
+            "axes": {
+              "X": [
+                -0.65,
+                -0.1,
+                0.75
+              ],
+              "Y": [
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "hand": "LeftHand",
+            "on_weapon": 0.32
+          }
+        ]
+      },
+      "guard_b": {
+        "base": "guard",
+        "rot": {
+          "Spine": [
+            2,
+            0,
+            0
+          ],
+          "LeftUpLeg": [
+            2,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            2,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -4,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -4,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            2,
+            0,
+            0
+          ],
+          "RightFoot": [
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "carry": {
+        "base": "src:neri_a_idle@0",
+        "rot": {
+          "RightArm": [
+            -12,
+            0,
+            -8
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -40
+          ]
+        },
+        "hand_target": {
+          "bone": "RightHand",
+          "point": [
+            -0.27,
+            -0.14,
+            0.9
+          ],
+          "axes": {
+            "X": [
+              0,
+              -0.26,
+              0.966
+            ],
+            "Y": [
+              0,
+              -0.966,
+              -0.26
+            ]
+          },
+          "twist_share": 0.5
+        }
+      },
+      "carry_run": {
+        "base": "src:neri_a_idle@0",
+        "rot": {
+          "RightArm": [
+            -12,
+            0,
+            -8
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -50
+          ]
+        },
+        "hand_target": {
+          "bone": "RightHand",
+          "point": [
+            -0.32,
+            -0.5,
+            0.8
+          ],
+          "axes": {
+            "X": [
+              0,
+              -0.42,
+              0.906
+            ],
+            "Y": [
+              0,
+              -0.906,
+              -0.42
+            ]
+          },
+          "twist_share": 0.5
+        }
+      }
+    },
+    "weapon_palm": [
+      0.0,
+      0.083,
+      0.0187
+    ],
+    "left_palm": [
+      0.0,
+      0.062,
+      0.0422
+    ],
+    "weapon_grip": 0.86,
+    "weapon_length": 2.0,
+    "weapon_clear": {
+      "butt": 0.025,
+      "head": 0.18
+    },
+    "grips": {
+      "RightHand": {
+        "haft": {
+          "y": 0.083,
+          "z": 0.0187,
+          "r": 0.024,
+          "press": 0.001,
+          "gap": 0.0005
+        },
+        "mcp": [
+          [
+            -0.05,
+            0.085
+          ],
+          [
+            0.045,
+            0.093
+          ]
+        ],
+        "joints": [
+          0.5,
+          0.78
+        ],
+        "soft": [
+          0.008,
+          0.006,
+          0.005
+        ],
+        "caps": [
+          85,
+          100,
+          70
+        ],
+        "thumb_x": [
+          0.044,
+          0.054
+        ],
+        "thumb": {
+          "base": [
+            0.045,
+            0.012,
+            -0.014
+          ],
+          "tip": [
+            0.08,
+            0.097,
+            0.016
+          ],
+          "to": [
+            -0.25,
+            0.45,
+            0.86
+          ],
+          "ip": [
+            0.55,
+            70
+          ],
+          "ip_axis": [
+            -1,
+            0,
+            0
+          ],
+          "soft": [
+            -0.01,
+            0.015
+          ],
+          "radius": [
+            0.022,
+            0.034
+          ]
+        }
+      },
+      "LeftHand": {
+        "haft": {
+          "y": 0.062,
+          "z": 0.0452,
+          "r": 0.027,
+          "press": 0.0,
+          "gap": 0.0005
+        },
+        "mcp": [
+          [
+            -0.05,
+            0.058
+          ],
+          [
+            0.045,
+            0.064
+          ]
+        ],
+        "joints": [
+          0.5,
+          0.78
+        ],
+        "soft": [
+          0.008,
+          0.006,
+          0.005
+        ],
+        "caps": [
+          45,
+          70,
+          45
+        ],
+        "thumb_x": [
+          0.044,
+          0.054
+        ],
+        "thumb": {
+          "base": [
+            0.05,
+            -0.02,
+            0.02
+          ],
+          "tip": [
+            0.08,
+            0.06,
+            0.037
+          ],
+          "to": [
+            -0.15,
+            0.78,
+            0.6
+          ],
+          "ip": [
+            0.55,
+            55
+          ],
+          "ip_axis": [
+            -1,
+            0,
+            0
+          ],
+          "soft": [
+            -0.01,
+            0.015
+          ],
+          "radius": [
+            0.022,
+            0.034
+          ]
+        }
+      }
+    }
+  },
+  "glaive": {
+    "rig": "art-src/chars/tripo/glaive_g1.glb",
+    "height": 2.0,
+    "facing": -90,
+    "origin": "bottom_point",
+    "decimate": 5800,
+    "tex": 1024,
+    "glow": "art-src/chars/glow/glaive_emissive.png",
+    "glow_strength": 3.0,
+    "glow_rules": [
+      {
+        "hue": [
+          185,
+          295
+        ],
+        "sat": [
+          0.12,
+          1.0
+        ],
+        "val": [
+          0.55,
+          1.0
+        ],
+        "box": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            1,
+            0.92,
+            1
+          ]
+        ]
+      },
+      {
+        "hue": [
+          0,
+          360
+        ],
+        "sat": [
+          0.0,
+          0.25
+        ],
+        "val": [
+          0.88,
+          1.0
+        ],
+        "box": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            1,
+            0.92,
+            1
+          ]
+        ]
+      }
+    ],
+    "static_clip": "idle",
+    "glow_close": 9
+  },
+  "trooper_preview": {
+    "rig": "art-src/chars/tripo/trooper_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 1.8,
+    "tex": 1024,
+    "clips": {
+      "idle": {
+        "src": "trooper_a_idle"
+      },
+      "walk": {
+        "src": "trooper_a_walk"
+      },
+      "box_01": {
+        "src": "trooper_a_box_01"
+      },
+      "box_02": {
+        "src": "trooper_a_box_02"
+      },
+      "box_03": {
+        "src": "trooper_a_box_03"
+      },
+      "slash": {
+        "src": "trooper_a_slash"
+      },
+      "defeat_03": {
+        "src": "trooper_a_defeat_03"
+      },
+      "hit_to_head": {
+        "src": "trooper_a_hit_to_head"
+      }
+    }
+  },
+  "trooper": {
+    "rig": "art-src/chars/tripo/trooper_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 1.8,
+    "tex": 1024,
+    "glow": "art-src/chars/glow/trooper_emissive.png",
+    "glow_strength": 2.5,
+    "glow_rules": [
+      {
+        "hue": [
+          12,
+          50
+        ],
+        "sat": [
+          0.45,
+          1.0
+        ],
+        "val": [
+          0.5,
+          1.0
+        ],
+        "box": [
+          [
+            0,
+            0.84,
+            0
+          ],
+          [
+            1,
+            0.95,
+            1
+          ]
+        ]
+      },
+      {
+        "hue": [
+          12,
+          50
+        ],
+        "sat": [
+          0.45,
+          1.0
+        ],
+        "val": [
+          0.45,
+          1.0
+        ],
+        "box": [
+          [
+            0,
+            0.15,
+            0.62
+          ],
+          [
+            1,
+            0.55,
+            1
+          ]
+        ]
+      }
+    ],
+    "glow_close": 5,
+    "left_palm": [
+      0.0,
+      0.05,
+      0.0
+    ],
+    "clips": {
+      "idle": {
+        "src": "trooper_a_idle",
+        "find_loop": [
+          3.0,
+          8.0
+        ],
+        "loop": true,
+        "add": "arms_pre",
+        "carry": {
+          "pose": "low",
+          "follow": "Spine2",
+          "follow_w": 0.8,
+          "left": 1.0
+        }
+      },
+      "walk": {
+        "src": "trooper_a_walk",
+        "loop": true,
+        "inplace": true,
+        "face": "mean",
+        "add": "arms_pre",
+        "carry": {
+          "pose": "low",
+          "follow": "Spine2",
+          "follow_w": 1.0,
+          "left": 1.0
+        }
+      },
+      "attack": {
+        "src": "trooper_a_box_02",
+        "t": [
+          1.15,
+          2.8
+        ]
+      },
+      "attack2": {
+        "src": "trooper_a_slash",
+        "t": [
+          0.8,
+          3.6
+        ],
+        "speed": 1.2
+      },
+      "hurt": {
+        "src": "trooper_a_hit_to_head",
+        "add": "arms_pre",
+        "carry": {
+          "keys": [
+            [
+              0,
+              "low"
+            ],
+            [
+              0.55,
+              "low",
+              0
+            ],
+            [
+              0.9,
+              "flinch",
+              0
+            ],
+            [
+              1.3,
+              "flinch",
+              0
+            ],
+            [
+              1.75,
+              "low",
+              0
+            ]
+          ],
+          "follow": "RightShoulder",
+          "follow_w": 1.0,
+          "left": 1.0
+        }
+      },
+      "ko": {
+        "src": "trooper_a_defeat_03",
+        "t": [
+          0.0,
+          4.6
+        ],
+        "ground": "ramp",
+        "ground_ramp": [
+          1.8,
+          3.2
+        ],
+        "carry": {
+          "pose": "low",
+          "follow": "Spine2",
+          "follow_w": 1.0,
+          "left": [
+            [
+              0,
+              1
+            ],
+            [
+              0.35,
+              1
+            ],
+            [
+              0.6,
+              0
+            ]
+          ],
+          "right": [
+            [
+              0,
+              1
+            ],
+            [
+              0.6,
+              1
+            ],
+            [
+              1.2,
+              0
+            ]
+          ]
+        },
+        "gun_floor": {
+          "margin": 0.002,
+          "rest_from": 3.45,
+          "lay": {
+            "side": "right",
+            "from": 3.0,
+            "to": 3.45,
+            "at": 4.6
+          }
+        }
+      },
+      "guard": {
+        "build": [
+          [
+            0,
+            "guard"
+          ],
+          [
+            1.2,
+            "guard_b"
+          ],
+          [
+            2.4,
+            "guard"
+          ]
+        ],
+        "loop": true,
+        "ground": true,
+        "carry": {
+          "pose": "guard_side",
+          "follow": "Spine2",
+          "follow_w": 1.0,
+          "left": 0.0
+        }
+      },
+      "aim": {
+        "src": "trooper_a_idle",
+        "find_loop": [
+          3.0,
+          8.0
+        ],
+        "loop": true,
+        "add": [
+          "arms_pre",
+          "aim_body"
+        ],
+        "carry": {
+          "pose": "shoulder",
+          "follow": "Spine2",
+          "follow_w": 0.35,
+          "left": 1.0
+        }
+      },
+      "aim_in": {
+        "src": "trooper_a_idle",
+        "t": [
+          0.0,
+          0.004
+        ],
+        "speed": 0.01,
+        "add": "arms_pre",
+        "add2": "aim_body",
+        "add2_env": [
+          [
+            0,
+            0
+          ],
+          [
+            0.4,
+            1
+          ]
+        ],
+        "carry": {
+          "keys": [
+            [
+              0,
+              "low"
+            ],
+            [
+              0.4,
+              "shoulder"
+            ]
+          ],
+          "follow": "Spine2",
+          "follow_w": 0.35,
+          "left": 1.0
+        }
+      },
+      "shoot": {
+        "src": "trooper_a_idle",
+        "t": [
+          0.0,
+          1.5
+        ],
+        "add": "arms_pre",
+        "add2": "aim_body",
+        "add2_env": [
+          [
+            0,
+            0
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            1.0,
+            1
+          ],
+          [
+            1.45,
+            0
+          ]
+        ],
+        "carry": {
+          "keys": [
+            [
+              0,
+              "low"
+            ],
+            [
+              0.3,
+              "shoulder"
+            ],
+            [
+              1.0,
+              "shoulder"
+            ],
+            [
+              1.45,
+              "low"
+            ]
+          ],
+          "follow": "Spine2",
+          "follow_w": 0.35,
+          "left": 1.0,
+          "kicks": [
+            [
+              0.42,
+              1.0
+            ],
+            [
+              0.53,
+              1.0
+            ],
+            [
+              0.64,
+              1.0
+            ]
+          ],
+          "recoil": {
+            "Spine": [
+              -1,
+              0,
+              0
+            ],
+            "Spine1": [
+              -1.5,
+              0,
+              0
+            ],
+            "Spine2": [
+              -2,
+              0,
+              0
+            ],
+            "Neck": [
+              -0.5,
+              0,
+              0
+            ],
+            "Head": [
+              -0.5,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "aim_fire": {
+        "src": "trooper_a_idle",
+        "t": [
+          0.0,
+          1.4
+        ],
+        "add": "arms_pre",
+        "add2": "aim_body",
+        "add2_env": [
+          [
+            0,
+            1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            1.3,
+            0
+          ]
+        ],
+        "carry": {
+          "keys": [
+            [
+              0,
+              "shoulder"
+            ],
+            [
+              0.8,
+              "shoulder"
+            ],
+            [
+              1.3,
+              "low"
+            ]
+          ],
+          "follow": "Spine2",
+          "follow_w": 0.35,
+          "left": 1.0,
+          "kicks": [
+            [
+              0.22,
+              2.4,
+              0.4
+            ]
+          ],
+          "recoil": {
+            "Spine": [
+              -1,
+              0,
+              0
+            ],
+            "Spine1": [
+              -1.5,
+              0,
+              0
+            ],
+            "Spine2": [
+              -2,
+              0,
+              0
+            ],
+            "Neck": [
+              -0.5,
+              0,
+              0
+            ],
+            "Head": [
+              -0.5,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "poses": {
+      "guard": {
+        "base": "idle@0",
+        "rot": {
+          "LeftUpLeg": [
+            24,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            18,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -40,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -36,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            18,
+            0,
+            0
+          ],
+          "RightFoot": [
+            18,
+            0,
+            0
+          ],
+          "Spine": [
+            8,
+            0,
+            0
+          ],
+          "Spine1": [
+            5,
+            0,
+            0
+          ],
+          "RightArm": [
+            10,
+            0,
+            -40
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -70
+          ],
+          "LeftArm": [
+            -10,
+            0,
+            55
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            70
+          ]
+        },
+        "ik": [
+          {
+            "hand": "LeftHand",
+            "point": [
+              -0.12,
+              -0.42,
+              1.3
+            ],
+            "forearm_face": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "dir": [
+                0,
+                -1,
+                0.15
+              ]
+            }
+          }
+        ]
+      },
+      "guard_b": {
+        "base": "guard",
+        "rot": {
+          "Spine": [
+            2,
+            0,
+            0
+          ],
+          "LeftUpLeg": [
+            2,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            2,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -4,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -4,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            2,
+            0,
+            0
+          ],
+          "RightFoot": [
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "arms_pre": {
+        "base": "rest",
+        "rot": {
+          "RightArm": [
+            0,
+            0,
+            -20
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -90
+          ],
+          "LeftArm": [
+            0,
+            0,
+            20
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            90
+          ],
+          "Spine": [
+            0,
+            -8,
+            0
+          ],
+          "Spine1": [
+            0,
+            -8,
+            0
+          ],
+          "Spine2": [
+            0,
+            -8,
+            0
+          ],
+          "Neck": [
+            0,
+            10,
+            0
+          ],
+          "Head": [
+            0,
+            12,
+            0
+          ]
+        }
+      },
+      "aim_body": {
+        "base": "rest",
+        "rot": {
+          "Spine": [
+            4,
+            0,
+            0
+          ],
+          "Spine1": [
+            4,
+            0,
+            0
+          ],
+          "Neck": [
+            10,
+            0,
+            0
+          ],
+          "Head": [
+            14,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "grips": {
+      "LeftHand": {
+        "haft": {
+          "y": 0.078,
+          "z": "palm",
+          "r": 0.02,
+          "press": -0.008,
+          "gap": 0.0005
+        },
+        "mcp": [
+          [
+            -0.08,
+            0.062
+          ],
+          [
+            0.06,
+            0.075
+          ]
+        ],
+        "x_from": -0.08,
+        "x_to": 0.06,
+        "joints": [
+          0.5,
+          0.78
+        ],
+        "soft": [
+          0.01,
+          0.008,
+          0.006
+        ],
+        "caps": [
+          85,
+          100,
+          70
+        ],
+        "thumb_x": [
+          0.066,
+          0.078
+        ],
+        "thumb": {
+          "base": [
+            0.05,
+            0.0,
+            0.01
+          ],
+          "tip": [
+            0.115,
+            0.095,
+            0.02
+          ],
+          "to": [
+            -0.2,
+            0.5,
+            0.84
+          ],
+          "ip": [
+            0.6,
+            60
+          ],
+          "ip_axis": [
+            -1,
+            0,
+            0
+          ],
+          "soft": [
+            -0.01,
+            0.02
+          ],
+          "radius": [
+            0.028,
+            0.042
+          ]
+        }
+      }
+    },
+    "cut": [
+      {
+        "bone": "RightHand",
+        "axis": [
+          0.077,
+          0.812,
+          0.578
+        ],
+        "point": [
+          0.039,
+          0.307,
+          0.201
+        ],
+        "radius": 0.042,
+        "t_from": -0.235,
+        "min_weight": 0.9
+      }
+    ],
+    "carbine": {
+      "points": "art-src/chars/build/carbine_points.json",
+      "axis": [
+        0.077,
+        0.812,
+        0.578
+      ],
+      "point": [
+        0.0168,
+        0.0681,
+        0.0545
+      ],
+      "roll_ref": [
+        0,
+        0,
+        1
+      ],
+      "roll": 180,
+      "left_palm": [
+        0.001,
+        0.078,
+        0.04
+      ],
+      "left_beta": -35,
+      "kick": {
+        "back": 0.01,
+        "rise": 3.0,
+        "rise_t": 0.035,
+        "fall_t": 0.16
+      }
+    },
+    "carry_poses": {
+      "low": {
+        "fwd": [
+          0.3,
+          -0.75,
+          -0.6
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "butt_at": {
+          "bone": "RightArm",
+          "off": [
+            0.05,
+            -0.225,
+            -0.1
+          ]
+        }
+      },
+      "shoulder": {
+        "fwd": [
+          0.02,
+          -1,
+          -0.06
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "butt_at": {
+          "bone": "RightArm",
+          "off": [
+            0.12,
+            -0.2,
+            0.03
+          ]
+        }
+      },
+      "flinch": {
+        "fwd": [
+          0.25,
+          -0.92,
+          -0.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "butt_at": {
+          "bone": "RightArm",
+          "off": [
+            0.08,
+            -0.2,
+            -0.05
+          ]
+        }
+      },
+      "guard_side": {
+        "fwd": [
+          -0.3,
+          -0.75,
+          -0.58
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ],
+        "butt_at": {
+          "bone": "RightArm",
+          "off": [
+            0.02,
+            -0.21,
+            -0.1
+          ]
+        }
+      }
+    }
+  },
+  "warden_preview": {
+    "rig": "art-src/chars/tripo/warden_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 3.4,
+    "tex": 2048,
+    "clips": {
+      "idle": {
+        "src": "warden_a_idle"
+      },
+      "walk": {
+        "src": "warden_a_walk"
+      },
+      "box_01": {
+        "src": "warden_a_box_01"
+      },
+      "box_02": {
+        "src": "warden_a_box_02"
+      },
+      "hit_to_body_01": {
+        "src": "warden_a_hit_to_body_01"
+      },
+      "fall": {
+        "src": "warden_a_fall"
+      }
+    }
+  },
+  "warden": {
+    "rig": "art-src/chars/tripo/warden_rig1.glb",
+    "strip": "mixamorig:",
+    "height": 3.4,
+    "tex": 2048,
+    "glow": "art-src/chars/glow/warden_emissive.png",
+    "glow_strength": 1.6,
+    "glow_rules": [
+      {
+        "hue": [
+          170,
+          235
+        ],
+        "sat": [
+          0.2,
+          1.0
+        ],
+        "val": [
+          0.35,
+          1.0
+        ],
+        "box": [
+          [
+            0.5,
+            0.6,
+            0.3
+          ],
+          [
+            1,
+            0.86,
+            0.7
+          ]
+        ]
+      },
+      {
+        "hue": [
+          0,
+          360
+        ],
+        "sat": [
+          0.0,
+          0.3
+        ],
+        "val": [
+          0.8,
+          1.0
+        ],
+        "box": [
+          [
+            0.6,
+            0.64,
+            0.38
+          ],
+          [
+            1,
+            0.82,
+            0.62
+          ]
+        ]
+      },
+      {
+        "hue": [
+          18,
+          55
+        ],
+        "sat": [
+          0.45,
+          1.0
+        ],
+        "val": [
+          0.5,
+          1.0
+        ],
+        "box": [
+          [
+            0.55,
+            0.78,
+            0.38
+          ],
+          [
+            1,
+            0.93,
+            0.62
+          ]
+        ]
+      }
+    ],
+    "glow_close": 5,
+    "clips": {
+      "idle": {
+        "src": "warden_a_idle",
+        "find_loop": [
+          3.0,
+          8.0
+        ],
+        "loop": true
+      },
+      "walk": {
+        "src": "warden_a_walk",
+        "loop": true,
+        "inplace": true,
+        "face": "mean",
+        "ground": "each"
+      },
+      "hurt": {
+        "src": "warden_a_hit_to_body_01",
+        "ground": "each"
+      },
+      "ko": {
+        "src": "warden_a_fall",
+        "ground": "ramp",
+        "ground_ramp": [
+          1.0,
+          1.8
+        ]
+      },
+      "dormant": {
+        "build": [
+          [
+            0,
+            "kneel"
+          ],
+          [
+            2.0,
+            "kneel_b"
+          ],
+          [
+            4.0,
+            "kneel"
+          ]
+        ],
+        "loop": true,
+        "ground": "each"
+      },
+      "wake": {
+        "build": [
+          [
+            0,
+            "kneel"
+          ],
+          [
+            0.5,
+            "kneel",
+            1.5
+          ],
+          [
+            0.9,
+            "kneel_push",
+            2.0
+          ],
+          [
+            1.9,
+            "rise"
+          ],
+          [
+            2.7,
+            "stand"
+          ]
+        ],
+        "ground": "each"
+      },
+      "attack": {
+        "build": [
+          [
+            0,
+            "stand"
+          ],
+          [
+            0.45,
+            "ram_back"
+          ],
+          [
+            0.62,
+            "ram_hit"
+          ],
+          [
+            0.95,
+            "ram_hit",
+            1.2
+          ],
+          [
+            1.6,
+            "stand"
+          ]
+        ],
+        "ground": "each"
+      },
+      "attack2": {
+        "build": [
+          [
+            0,
+            "stand"
+          ],
+          [
+            0.5,
+            "grab_reach"
+          ],
+          [
+            0.8,
+            "grab_reach",
+            1.5
+          ],
+          [
+            1.3,
+            "grab_pull"
+          ],
+          [
+            1.9,
+            "grab_pull",
+            1.0
+          ],
+          [
+            2.5,
+            "stand"
+          ]
+        ],
+        "ground": "each"
+      },
+      "cast": {
+        "build": [
+          [
+            0,
+            "stand"
+          ],
+          [
+            0.5,
+            "brace"
+          ],
+          [
+            0.7,
+            "brace",
+            2.5
+          ],
+          [
+            2.0,
+            "brace",
+            2.5
+          ],
+          [
+            2.6,
+            "stand"
+          ]
+        ],
+        "ground": "each"
+      }
+    },
+    "poses": {
+      "kneel": {
+        "base": "idle@0",
+        "rot": {
+          "LeftUpLeg": [
+            85,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -95,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            10,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            -5,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -95,
+            0,
+            0
+          ],
+          "RightFoot": [
+            -20,
+            0,
+            0
+          ],
+          "Spine": [
+            22,
+            0,
+            0
+          ],
+          "Spine1": [
+            10,
+            0,
+            0
+          ],
+          "Spine2": [
+            6,
+            0,
+            0
+          ],
+          "Neck": [
+            10,
+            0,
+            0
+          ],
+          "Head": [
+            18,
+            0,
+            0
+          ]
+        }
+      },
+      "kneel_b": {
+        "base": "kneel",
+        "rot": {
+          "Spine": [
+            1.5,
+            0,
+            0
+          ],
+          "Spine1": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "kneel_push": {
+        "base": "kneel",
+        "rot": {
+          "Spine": [
+            -12,
+            0,
+            0
+          ],
+          "Spine1": [
+            -5,
+            0,
+            0
+          ],
+          "Head": [
+            -20,
+            0,
+            0
+          ],
+          "LeftUpLeg": [
+            -10,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            15,
+            0,
+            0
+          ]
+        }
+      },
+      "rise": {
+        "base": "idle@0",
+        "rot": {
+          "LeftUpLeg": [
+            35,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -40,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            10,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -30,
+            0,
+            0
+          ],
+          "Spine": [
+            10,
+            0,
+            0
+          ],
+          "Head": [
+            -5,
+            0,
+            0
+          ]
+        }
+      },
+      "ram_back": {
+        "base": "idle@0",
+        "rot": {
+          "Spine": [
+            4,
+            -12,
+            0
+          ],
+          "Spine1": [
+            0,
+            -10,
+            0
+          ],
+          "RightArm": [
+            0,
+            0,
+            25
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -70
+          ],
+          "LeftUpLeg": [
+            12,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -12,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            -6,
+            0,
+            0
+          ]
+        }
+      },
+      "ram_hit": {
+        "base": "idle@0",
+        "rot": {
+          "Spine": [
+            10,
+            14,
+            0
+          ],
+          "Spine1": [
+            4,
+            10,
+            0
+          ],
+          "LeftUpLeg": [
+            20,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -20,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            -12,
+            0,
+            0
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -20
+          ]
+        },
+        "ik": [
+          {
+            "hand": "RightHand",
+            "point": [
+              -0.3,
+              -1.45,
+              2.35
+            ]
+          }
+        ]
+      },
+      "grab_reach": {
+        "base": "stand",
+        "rot": {
+          "Spine": [
+            24,
+            -8,
+            0
+          ],
+          "Spine1": [
+            8,
+            0,
+            0
+          ],
+          "LeftUpLeg": [
+            25,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -25,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            -8,
+            0,
+            0
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            25
+          ]
+        },
+        "ik": [
+          {
+            "hand": "LeftHand",
+            "point": [
+              0.3,
+              -1.25,
+              1.65
+            ]
+          }
+        ]
+      },
+      "grab_pull": {
+        "base": "stand",
+        "rot": {
+          "Spine": [
+            4,
+            6,
+            0
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            60
+          ]
+        },
+        "ik": [
+          {
+            "hand": "LeftHand",
+            "point": [
+              0.45,
+              -0.85,
+              2.15
+            ]
+          }
+        ]
+      },
+      "brace": {
+        "base": "idle@0",
+        "rot": {
+          "LeftUpLeg": [
+            18,
+            0,
+            0
+          ],
+          "RightUpLeg": [
+            18,
+            0,
+            0
+          ],
+          "LeftLeg": [
+            -36,
+            0,
+            0
+          ],
+          "RightLeg": [
+            -36,
+            0,
+            0
+          ],
+          "LeftFoot": [
+            16,
+            0,
+            0
+          ],
+          "RightFoot": [
+            16,
+            0,
+            0
+          ],
+          "Spine": [
+            -10,
+            0,
+            0
+          ],
+          "Spine1": [
+            -6,
+            0,
+            0
+          ],
+          "Head": [
+            -14,
+            0,
+            0
+          ],
+          "RightArm": [
+            -18,
+            0,
+            18
+          ],
+          "LeftArm": [
+            -18,
+            0,
+            -18
+          ],
+          "RightForeArm": [
+            0,
+            0,
+            -15
+          ],
+          "LeftForeArm": [
+            0,
+            0,
+            15
+          ]
+        }
+      },
+      "stand": {
+        "base": "idle@0"
+      }
+    },
+    "tone": {
+      "gain": 0.55,
+      "keep_sat": 0.7,
+      "sat": [
+        0.2,
+        0.5
+      ],
+      "rough": 0.85
+    }
+  },
+  "crawler": {
+    "rig": "art-src/chars/tripo/crawler_rig1.glb",
+    "strip": "tripo::",
+    "height": 1.6,
+    "measure": "y",
+    "tex": 1024,
+    "lateral": [
+      "3_Left_Limb_0",
+      "3_Right_Limb_0"
+    ],
+    "feet": [
+      "1_Left_Limb_2",
+      "2_Left_Limb_2",
+      "3_Left_Limb_2",
+      "1_Right_Limb_2",
+      "2_Right_Limb_2",
+      "3_Right_Limb_2"
+    ],
+    "glow": "art-src/chars/glow/crawler_emissive.png",
+    "glow_strength": 2.0,
+    "glow_rules": [
+      {
+        "hue": [
+          35,
+          70
+        ],
+        "sat": [
+          0.4,
+          1.0
+        ],
+        "val": [
+          0.55,
+          1.0
+        ],
+        "box": [
+          [
+            0.5,
+            0.35,
+            0.2
+          ],
+          [
+            0.9,
+            0.8,
+            0.8
+          ]
+        ]
+      }
+    ],
+    "glow_close": 5,
+    "clips": {
+      "idle": {
+        "build": [
+          [
+            0,
+            "c_rest"
+          ],
+          [
+            1.2,
+            "c_breathe"
+          ],
+          [
+            2.4,
+            "c_rest"
+          ]
+        ],
+        "loop": true,
+        "normalise": true,
+        "ground": false
+      },
+      "walk": {
+        "src": "crawler_a_walk",
+        "loop": true,
+        "inplace": true,
+        "face": "mean",
+        "ground": "each"
+      },
+      "attack": {
+        "build": [
+          [
+            0,
+            "c_rest"
+          ],
+          [
+            0.35,
+            "c_atk_up"
+          ],
+          [
+            0.5,
+            "c_atk_hit"
+          ],
+          [
+            0.8,
+            "c_atk_hit"
+          ],
+          [
+            1.3,
+            "c_rest"
+          ]
+        ],
+        "normalise": true,
+        "ground": false
+      },
+      "guard": {
+        "build": [
+          [
+            0,
+            "c_guard"
+          ],
+          [
+            1.2,
+            "c_guard_b"
+          ],
+          [
+            2.4,
+            "c_guard"
+          ]
+        ],
+        "loop": true,
+        "normalise": true,
+        "ground": false
+      },
+      "hurt": {
+        "build": [
+          [
+            0,
+            "c_rest"
+          ],
+          [
+            0.12,
+            "c_hurt"
+          ],
+          [
+            0.35,
+            "c_hurt",
+            2.0
+          ],
+          [
+            0.9,
+            "c_rest"
+          ]
+        ],
+        "normalise": true,
+        "ground": "each"
+      },
+      "ko": {
+        "build": [
+          [
+            0,
+            "c_rest"
+          ],
+          [
+            0.25,
+            "c_hurt"
+          ],
+          [
+            0.8,
+            "c_ko_tip"
+          ],
+          [
+            1.25,
+            "c_ko"
+          ]
+        ],
+        "normalise": true,
+        "ground": "each"
+      }
+    },
+    "poses": {
+      "c_rest": {
+        "base": "rest"
+      },
+      "c_breathe": {
+        "base": "rest",
+        "root": [
+          0,
+          0,
+          -0.004
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -4
+          ]
+        ]
+      },
+      "c_atk_up": {
+        "base": "rest",
+        "root": [
+          -0.02,
+          0,
+          0
+        ],
+        "root_rot": [
+          0,
+          -5,
+          0
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -35
+          ],
+          [
+            "0_Left_Limb_1",
+            [
+              0,
+              1,
+              0
+            ],
+            -25
+          ],
+          [
+            "bone_26",
+            [
+              0,
+              1,
+              0
+            ],
+            -20
+          ]
+        ]
+      },
+      "c_atk_hit": {
+        "base": "rest",
+        "root": [
+          0.04,
+          0,
+          0
+        ],
+        "root_rot": [
+          0,
+          4,
+          0
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -2
+          ],
+          [
+            "0_Left_Limb_1",
+            [
+              0,
+              1,
+              0
+            ],
+            2
+          ],
+          [
+            "bone_26",
+            [
+              0,
+              1,
+              0
+            ],
+            8
+          ]
+        ]
+      },
+      "c_guard": {
+        "base": "rest",
+        "root": [
+          -0.015,
+          0,
+          0
+        ],
+        "root_rot": [
+          0,
+          -4,
+          0
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              0,
+              1
+            ],
+            20
+          ],
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -15
+          ],
+          [
+            "0_Left_Limb_1",
+            [
+              0,
+              1,
+              0
+            ],
+            -30
+          ]
+        ]
+      },
+      "c_guard_b": {
+        "base": "c_guard",
+        "root": [
+          0,
+          0,
+          -0.003
+        ]
+      },
+      "c_hurt": {
+        "base": "rest",
+        "root": [
+          -0.05,
+          0,
+          0
+        ],
+        "root_rot": [
+          3,
+          -8,
+          0
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -20
+          ]
+        ]
+      },
+      "c_ko": {
+        "base": "rest",
+        "root_rot": [
+          -104,
+          0,
+          0
+        ],
+        "wrot": [
+          [
+            "0_Left_Limb_0",
+            [
+              0,
+              1,
+              0
+            ],
+            -25
+          ]
+        ]
+      },
+      "c_ko_tip": {
+        "base": "rest",
+        "root_rot": [
+          -55,
+          4,
+          0
+        ]
+      }
+    }
+  },
+  "drone": {
+    "rig": "art-src/chars/tripo/drone_g1.glb",
+    "height": 0.8,
+    "measure": "xy",
+    "facing": -90,
+    "tex": 1024,
+    "glow": "art-src/chars/glow/drone_emissive.png",
+    "glow_strength": 2.5,
+    "glow_rules": [
+      {
+        "hue": [
+          335,
+          20
+        ],
+        "sat": [
+          0.45,
+          1.0
+        ],
+        "val": [
+          0.3,
+          1.0
+        ],
+        "box": [
+          [
+            0.55,
+            0.2,
+            0.3
+          ],
+          [
+            1,
+            0.75,
+            0.7
+          ]
+        ]
+      }
+    ],
+    "glow_close": 5,
+    "post": "drone_post.py"
+  },
+  "crate": {
+    "rig": "art-src/chars/tripo/crate_g1.glb",
+    "height": 0.8,
+    "measure": "z",
+    "facing": -90,
+    "tex": 1024,
+    "glow": "art-src/chars/glow/crate_emissive.png",
+    "glow_strength": 2.0,
+    "glow_rules": [
+      {
+        "hue": [
+          0,
+          360
+        ],
+        "sat": [
+          0.0,
+          0.35
+        ],
+        "val": [
+          0.82,
+          1.0
+        ],
+        "box": [
+          [
+            0.8,
+            0.6,
+            0.25
+          ],
+          [
+            1,
+            0.95,
+            0.75
+          ]
+        ]
+      }
+    ],
+    "glow_close": 3,
+    "post": "crate_post.py",
+    "lid_cut": 0.69,
+    "well_depth": 0.42
+  },
+  "crate_open": {
+    "rig": "art-src/chars/tripo/crate_g1.glb",
+    "height": 0.8,
+    "measure": "z",
+    "facing": -90,
+    "tex": 1024,
+    "glow": "art-src/chars/glow/crate_emissive.png",
+    "glow_strength": 2.0,
+    "post": "crate_post.py",
+    "lid_cut": 0.69,
+    "well_depth": 0.42,
+    "lid_open": true
+  }
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "name": "dawn_a",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/stages/reactor/paint/dawn_a.png",
+  "keep_json": true,
+  "input": {
+   "prompt": "Edit this painting of a game level. The result must be the same image exactly: the same camera, framing and composition, and every deck, floor edge, step, stair, railing and railing post, pipe, the great pipe elbow, column, tank, door, wall, the lift cage, every roof and every distant building in exactly the same place, at the same size and with the same outline, so the edited picture lines up with the original pixel for pixel. Do not move, add, remove, resize, simplify or redraw any object, and keep every rivet, seam, stain, rust streak and texture. Change ONLY the light, the sky and the weather. The picture shows the outside of a reactor high above a huge industrial city: a wet steel loading dock with a freight lift cage at the lower left, a flight of grated steps up to a concrete deck with six round coolant pools in steel rims, a pipe trench, a grated catwalk with one great pipe elbow arching over it, a small tiled rest alcove, three tall riveted condenser columns on a walkway, a short final stair up to a platform before a colossal round blast door with a round glass port, and the shutdown lever with a red grip to the door's right. The new time: early morning just after sunrise, the reactor has just been shut down. The smog has broken. Low, warm golden sunlight comes from the upper left and rakes across the reactor's walls, decks, pipes and columns, with long soft shadows falling toward the lower right; sunlit faces glow warm gold, shadowed faces are soft cool blue-grey, never black. The sky at the top is clearing to pale blue, with peach and soft gold low down and a few thin clouds. The city far below at the upper left lies in soft pale morning haze, its low rooftops, stacks and tanks catching the gold light, with only a few small lights still on and no neon. The reactor is shut down: the six coolant pools are dark, still water reflecting the pale sky, with no glow at all; the blast door's round port is dark glass reflecting the morning; every floodlight box and strip light is switched off (plain unlit fittings); the small red warning lights on the railing posts are off. Steam is thin, white and wispy, lit by the sun. Wet steel, puddles and wet concrete catch the gold light. Still the same dense, worn industrial place, now calm and quiet. No people, no creatures. Do not draw the sun itself: no sun disc, no sun with rays, no sunburst or flower-like sun, no lens flare. No birds of any kind, no flocks, no gulls, no rainbow, no kites. Do not show any of these anywhere: lanterns, hanging lamps, caged lamps or old-fashioned lamp posts; bells; lighthouses or a tower with a searchlight or sweeping searchlight beams; trains, rail tracks, carriages or stations; high-rise tower blocks or skyscrapers with grids of lit windows; lightning-bolt signs or electric arcs drawn as bolts; telephones, intercoms or handsets; radios, radio masts, aerials, dish antennas or radio telescopes; oil-drum fires, campfires, flames from stacks, lava or molten metal; animals, birds, cats, dogs, bats, moths, frogs or insects of any kind; rockets or missile-shaped tanks; boilers or tanks with spouts; airships, blimps or balloons; a big wheel on the skyline; a ringed planet or a ringed logo; fireworks; stars or shooting stars; snowflakes; plants, leaves or lily pads on the pools; flying drones; readable text, letters, numbers or logos. ",
+   "image_urls": [
+    "@art-src/stages/reactor/paint/finish_b.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2304
+   },
+   "quality": "high",
+   "output_format": "png"
+  }
+ },
+ {
+  "name": "dawn_b",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/stages/reactor/paint/dawn_b.png",
+  "keep_json": true,
+  "input": {
+   "prompt": "Edit this painting of a game level. The result must be the same image exactly: the same camera, framing and composition, and every deck, floor edge, step, stair, railing and railing post, pipe, the great pipe elbow, column, tank, door, wall, the lift cage, every roof and every distant building in exactly the same place, at the same size and with the same outline, so the edited picture lines up with the original pixel for pixel. Do not move, add, remove, resize, simplify or redraw any object, and keep every rivet, seam, stain, rust streak and texture. Change ONLY the light, the sky and the weather. The picture shows the outside of a reactor high above a huge industrial city: a wet steel loading dock with a freight lift cage at the lower left, a flight of grated steps up to a concrete deck with six round coolant pools in steel rims, a pipe trench, a grated catwalk with one great pipe elbow arching over it, a small tiled rest alcove, three tall riveted condenser columns on a walkway, a short final stair up to a platform before a colossal round blast door with a round glass port, and the shutdown lever with a red grip to the door's right. The new time: early morning just after sunrise, the reactor has just been shut down. The smog has broken. Low, warm golden sunlight comes from the upper left and rakes across the reactor's walls, decks, pipes and columns, with long soft shadows falling toward the lower right; sunlit faces glow warm gold, shadowed faces are soft cool blue-grey, never black. The sky at the top is clearing to pale blue, with peach and soft gold low down and a few thin clouds. The city far below at the upper left lies in soft pale morning haze, its low rooftops, stacks and tanks catching the gold light, with only a few small lights still on and no neon. The reactor is shut down: the six coolant pools are dark, still water reflecting the pale sky, with no glow at all; the blast door's round port is dark glass reflecting the morning; every floodlight box and strip light is switched off (plain unlit fittings); the small red warning lights on the railing posts are off. Steam is thin, white and wispy, lit by the sun. Wet steel, puddles and wet concrete catch the gold light. Still the same dense, worn industrial place, now calm and quiet. No people, no creatures. Do not draw the sun itself: no sun disc, no sun with rays, no sunburst or flower-like sun, no lens flare. No birds of any kind, no flocks, no gulls, no rainbow, no kites. Do not show any of these anywhere: lanterns, hanging lamps, caged lamps or old-fashioned lamp posts; bells; lighthouses or a tower with a searchlight or sweeping searchlight beams; trains, rail tracks, carriages or stations; high-rise tower blocks or skyscrapers with grids of lit windows; lightning-bolt signs or electric arcs drawn as bolts; telephones, intercoms or handsets; radios, radio masts, aerials, dish antennas or radio telescopes; oil-drum fires, campfires, flames from stacks, lava or molten metal; animals, birds, cats, dogs, bats, moths, frogs or insects of any kind; rockets or missile-shaped tanks; boilers or tanks with spouts; airships, blimps or balloons; a big wheel on the skyline; a ringed planet or a ringed logo; fireworks; stars or shooting stars; snowflakes; plants, leaves or lily pads on the pools; flying drones; readable text, letters, numbers or logos. ",
+   "image_urls": [
+    "@art-src/stages/reactor/paint/finish_b.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2304
+   },
+   "quality": "high",
+   "output_format": "png"
+  }
+ },
+ {
+  "name": "dawn_c",
+  "endpoint": "openai/gpt-image-2.6/sunburst/edit",
+  "out": "art-src/stages/reactor/paint/dawn_c.png",
+  "keep_json": true,
+  "input": {
+   "prompt": "Edit this painting of a game level. The result must be the same image exactly: the same camera, framing and composition, and every deck, floor edge, step, stair, railing and railing post, pipe, the great pipe elbow, column, tank, door, wall, the lift cage, every roof and every distant building in exactly the same place, at the same size and with the same outline, so the edited picture lines up with the original pixel for pixel. Do not move, add, remove, resize, simplify or redraw any object, and keep every rivet, seam, stain, rust streak and texture. Change ONLY the light, the sky and the weather. The picture shows the outside of a reactor high above a huge industrial city: a wet steel loading dock with a freight lift cage at the lower left, a flight of grated steps up to a concrete deck with six round coolant pools in steel rims, a pipe trench, a grated catwalk with one great pipe elbow arching over it, a small tiled rest alcove, three tall riveted condenser columns on a walkway, a short final stair up to a platform before a colossal round blast door with a round glass port, and the shutdown lever with a red grip to the door's right. The new time: early morning just after sunrise, the reactor has just been shut down. The smog has broken. Low, warm golden sunlight comes from the upper left and rakes across the reactor's walls, decks, pipes and columns, with long soft shadows falling toward the lower right; sunlit faces glow warm gold, shadowed faces are soft cool blue-grey, never black. The sky at the top is clearing to pale blue, with peach and soft gold low down and a few thin clouds. The city far below at the upper left lies in soft pale morning haze, its low rooftops, stacks and tanks catching the gold light, with only a few small lights still on and no neon. The reactor is shut down: the six coolant pools are dark, still water reflecting the pale sky, with no glow at all; the blast door's round port is dark glass reflecting the morning; every floodlight box and strip light is switched off (plain unlit fittings); the small red warning lights on the railing posts are off. Steam is thin, white and wispy, lit by the sun. Wet steel, puddles and wet concrete catch the gold light. Still the same dense, worn industrial place, now calm and quiet. No people, no creatures. Do not draw the sun itself: no sun disc, no sun with rays, no sunburst or flower-like sun, no lens flare. No birds of any kind, no flocks, no gulls, no rainbow, no kites. Do not show any of these anywhere: lanterns, hanging lamps, caged lamps or old-fashioned lamp posts; bells; lighthouses or a tower with a searchlight or sweeping searchlight beams; trains, rail tracks, carriages or stations; high-rise tower blocks or skyscrapers with grids of lit windows; lightning-bolt signs or electric arcs drawn as bolts; telephones, intercoms or handsets; radios, radio masts, aerials, dish antennas or radio telescopes; oil-drum fires, campfires, flames from stacks, lava or molten metal; animals, birds, cats, dogs, bats, moths, frogs or insects of any kind; rockets or missile-shaped tanks; boilers or tanks with spouts; airships, blimps or balloons; a big wheel on the skyline; a ringed planet or a ringed logo; fireworks; stars or shooting stars; snowflakes; plants, leaves or lily pads on the pools; flying drones; readable text, letters, numbers or logos. ",
+   "image_urls": [
+    "@art-src/stages/reactor/paint/finish_b.png"
+   ],
+   "image_size": {
+    "width": 3072,
+    "height": 2304
+   },
+   "quality": "high",
+   "output_format": "png"
+  }
+ }
+]

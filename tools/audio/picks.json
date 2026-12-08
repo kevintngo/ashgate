@@ -1,0 +1,3440 @@
+{
+ "sfx": {
+  "ui_tap": {
+   "files": [
+    "ui_tap_1.mp3",
+    "ui_tap_2.mp3"
+   ],
+   "chosen": [
+    "ui_tap_t1",
+    "ui_tap_t2"
+   ],
+   "all": [
+    {
+     "take": "ui_tap_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ui_tap_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ui_tap_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "step_stone": {
+   "files": [
+    "step_stone_1.mp3",
+    "step_stone_2.mp3",
+    "step_stone_3.mp3",
+    "step_stone_4.mp3"
+   ],
+   "chosen": [
+    "step_stone_t1@3.87",
+    "step_stone_t1@2.26",
+    "step_stone_t2@2.29",
+    "step_stone_t2@0.20"
+   ],
+   "all": [
+    {
+     "take": "step_stone_t1@0.68",
+     "score": 17.3,
+     "notes": [
+      "current",
+      "L-24.5 C533"
+     ]
+    },
+    {
+     "take": "step_stone_t1@1.49",
+     "score": 16.95,
+     "notes": [
+      "current",
+      "L-25.5 C714"
+     ]
+    },
+    {
+     "take": "step_stone_t1@2.26",
+     "score": 17.79,
+     "notes": [
+      "current",
+      "L-26.0 C563"
+     ]
+    },
+    {
+     "take": "step_stone_t1@3.10",
+     "score": 16.41,
+     "notes": [
+      "current",
+      "L-25.6 C868"
+     ]
+    },
+    {
+     "take": "step_stone_t1@3.87",
+     "score": 17.84,
+     "notes": [
+      "current",
+      "L-26.2 C528"
+     ]
+    },
+    {
+     "take": "step_stone_t2@0.20",
+     "score": 17.34,
+     "notes": [
+      "current",
+      "L-26.4 C438"
+     ]
+    },
+    {
+     "take": "step_stone_t2@0.91",
+     "score": 16.74,
+     "notes": [
+      "current",
+      "L-27.3 C763"
+     ]
+    },
+    {
+     "take": "step_stone_t2@1.58",
+     "score": 17.18,
+     "notes": [
+      "current",
+      "L-26.4 C413"
+     ]
+    },
+    {
+     "take": "step_stone_t2@2.29",
+     "score": 17.7,
+     "notes": [
+      "current",
+      "L-26.7 C586"
+     ]
+    },
+    {
+     "take": "step_stone_t2@2.96",
+     "score": 17.24,
+     "notes": [
+      "current",
+      "L-26.5 C426"
+     ]
+    },
+    {
+     "take": "step_stone_t2@3.68",
+     "score": 16.03,
+     "notes": [
+      "current",
+      "L-27.7 C929"
+     ]
+    },
+    {
+     "take": "step_stone_t2@4.36",
+     "score": 16.37,
+     "notes": [
+      "current",
+      "L-27.0 C334"
+     ]
+    }
+   ]
+  },
+  "step_wet": {
+   "files": [
+    "step_wet_1.mp3",
+    "step_wet_2.mp3",
+    "step_wet_3.mp3",
+    "step_wet_4.mp3"
+   ],
+   "chosen": [
+    "step_wet_t1@0.04",
+    "step_wet_t1@3.00",
+    "step_wet_t1@2.27",
+    "step_wet_t1@1.02"
+   ],
+   "all": [
+    {
+     "take": "step_wet_t1@0.04",
+     "score": 17.22,
+     "notes": [
+      "current",
+      "L-29.5 C4795"
+     ]
+    },
+    {
+     "take": "step_wet_t1@0.42",
+     "score": 16.34,
+     "notes": [
+      "current",
+      "L-35.8 C4264"
+     ]
+    },
+    {
+     "take": "step_wet_t1@1.02",
+     "score": 16.49,
+     "notes": [
+      "current",
+      "L-27.5 C3719"
+     ]
+    },
+    {
+     "take": "step_wet_t1@1.37",
+     "score": 14.33,
+     "notes": [
+      "current",
+      "L-40.1 C5229"
+     ]
+    },
+    {
+     "take": "step_wet_t1@1.97",
+     "score": 16.48,
+     "notes": [
+      "current",
+      "L-32.8 C3161"
+     ]
+    },
+    {
+     "take": "step_wet_t1@2.27",
+     "score": 16.58,
+     "notes": [
+      "current",
+      "L-33.3 C5260"
+     ]
+    },
+    {
+     "take": "step_wet_t1@3.00",
+     "score": 17.16,
+     "notes": [
+      "current",
+      "L-30.0 C3529"
+     ]
+    },
+    {
+     "take": "step_wet_t1@3.42",
+     "score": 16.26,
+     "notes": [
+      "current",
+      "L-33.3 C5894"
+     ]
+    },
+    {
+     "take": "step_wet_t2@0.04",
+     "score": 15.6,
+     "notes": [
+      "current",
+      "L-31.6 C4495"
+     ]
+    },
+    {
+     "take": "step_wet_t2@0.50",
+     "score": -8.25,
+     "notes": [
+      "current",
+      "L-43.3 C4119"
+     ]
+    },
+    {
+     "take": "step_wet_t2@0.81",
+     "score": 15.91,
+     "notes": [
+      "current",
+      "L-30.9 C4400"
+     ]
+    },
+    {
+     "take": "step_wet_t2@1.13",
+     "score": -9.16,
+     "notes": [
+      "current",
+      "L-46.2 C4209"
+     ]
+    },
+    {
+     "take": "step_wet_t2@1.59",
+     "score": 15.09,
+     "notes": [
+      "current",
+      "L-28.7 C4002"
+     ]
+    },
+    {
+     "take": "step_wet_t2@2.51",
+     "score": 13.98,
+     "notes": [
+      "current",
+      "L-25.5 C3949"
+     ]
+    },
+    {
+     "take": "step_wet_t2@3.33",
+     "score": 15.7,
+     "notes": [
+      "current",
+      "L-30.1 C4199"
+     ]
+    }
+   ]
+  },
+  "tide_wipe": {
+   "files": [
+    "tide_wipe.mp3"
+   ],
+   "chosen": [
+    "tide_wipe_t1"
+   ],
+   "all": [
+    {
+     "take": "tide_wipe_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "tide_wipe_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "break": {
+   "files": [
+    "break.mp3"
+   ],
+   "chosen": [
+    "break_t6"
+   ],
+   "all": [
+    {
+     "take": "break_t1",
+     "score": -0.8,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "reaches only -16.6 of -15 LUFS"
+     ]
+    },
+    {
+     "take": "break_t2",
+     "score": -2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "centroid 5323 outside 100-4500"
+     ]
+    },
+    {
+     "take": "break_t3",
+     "score": 21.94,
+     "notes": [
+      "current",
+      "dense 1.7 body 0.41 crack 0.33"
+     ]
+    },
+    {
+     "take": "break_t4",
+     "score": 16.01,
+     "notes": [
+      "current",
+      "dense 1.6 body 0.46 crack 0.32"
+     ]
+    },
+    {
+     "take": "break_t5",
+     "score": 14.26,
+     "notes": [
+      "current",
+      "dense 2.1 body 0.51 crack 0.35"
+     ]
+    },
+    {
+     "take": "break_t6",
+     "score": 21.95,
+     "notes": [
+      "current",
+      "dense 2.9 body 0.24 crack 0.60"
+     ]
+    }
+   ]
+  },
+  "ui_confirm": {
+   "files": [
+    "ui_confirm.mp3"
+   ],
+   "chosen": [
+    "ui_confirm_t1"
+   ],
+   "all": [
+    {
+     "take": "ui_confirm_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ui_confirm_t2",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.0 s)",
+      "not screened"
+     ]
+    }
+   ]
+  },
+  "ui_back": {
+   "files": [
+    "ui_back.mp3"
+   ],
+   "chosen": [
+    "ui_back_t1"
+   ],
+   "all": [
+    {
+     "take": "ui_back_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ui_back_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "ui_error": {
+   "files": [
+    "ui_error.mp3"
+   ],
+   "chosen": [
+    "ui_error_t1"
+   ],
+   "all": [
+    {
+     "take": "ui_error_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ui_error_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "cache_open": {
+   "files": [
+    "cache_open.mp3"
+   ],
+   "chosen": [
+    "cache_open_t3"
+   ],
+   "all": [
+    {
+     "take": "cache_open_t1",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "cache_open_t2",
+     "score": 6.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "cache_open_t3",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "cache_open_t4",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "pearl_get": {
+   "files": [
+    "pearl_get.mp3"
+   ],
+   "chosen": [
+    "pearl_get_t1"
+   ],
+   "all": [
+    {
+     "take": "pearl_get_t1",
+     "score": 10.0,
+     "notes": []
+    },
+    {
+     "take": "pearl_get_t2",
+     "score": 4.0,
+     "notes": []
+    }
+   ]
+  },
+  "item_get": {
+   "files": [
+    "item_get.mp3"
+   ],
+   "chosen": [
+    "item_get_t1"
+   ],
+   "all": [
+    {
+     "take": "item_get_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "item_get_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "font_heal": {
+   "files": [
+    "font_heal.mp3"
+   ],
+   "chosen": [
+    "font_heal_t1"
+   ],
+   "all": [
+    {
+     "take": "font_heal_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "font_heal_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "sign_read": {
+   "files": [
+    "sign_read.mp3"
+   ],
+   "chosen": [
+    "sign_read_t4"
+   ],
+   "all": [
+    {
+     "take": "sign_read_t1",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.5 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "sign_read_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "sign_read_t3",
+     "score": 17.0,
+     "notes": [
+      "current",
+      "centroid 633 outside 800-12000"
+     ]
+    },
+    {
+     "take": "sign_read_t4",
+     "score": 17.0,
+     "notes": [
+      "current",
+      "centroid 612 outside 800-12000"
+     ]
+    }
+   ]
+  },
+  "gate_open": {
+   "files": [
+    "gate_open.mp3"
+   ],
+   "chosen": [
+    "gate_open_t4"
+   ],
+   "all": [
+    {
+     "take": "gate_open_t1",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "gate_open_t2",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "gate_open_t3",
+     "score": 6.0,
+     "notes": [
+      "retake prompt"
+     ]
+    },
+    {
+     "take": "gate_open_t4",
+     "score": 8.0,
+     "notes": [
+      "retake prompt"
+     ]
+    }
+   ]
+  },
+  "turn_hero": {
+   "files": [
+    "turn_hero.mp3"
+   ],
+   "chosen": [
+    "turn_hero_t1"
+   ],
+   "all": [
+    {
+     "take": "turn_hero_t1",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "turn_hero_t2",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "strike_swing": {
+   "files": [
+    "strike_swing_1.mp3",
+    "strike_swing_2.mp3"
+   ],
+   "chosen": [
+    "strike_swing_t4",
+    "strike_swing_t5"
+   ],
+   "all": [
+    {
+     "take": "strike_swing_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_swing_t2",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_swing_t3",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_swing_t4",
+     "score": 21.04,
+     "notes": [
+      "current",
+      "dense 6.0 body 0.82 crack 0.02"
+     ]
+    },
+    {
+     "take": "strike_swing_t5",
+     "score": 21.02,
+     "notes": [
+      "current",
+      "dense 6.0 body 0.83 crack 0.01"
+     ]
+    },
+    {
+     "take": "strike_swing_t6",
+     "score": 21.02,
+     "notes": [
+      "current",
+      "dense 6.0 body 0.87 crack 0.01"
+     ]
+    },
+    {
+     "take": "strike_swing_t7",
+     "score": 21.02,
+     "notes": [
+      "current",
+      "dense 6.0 body 0.93 crack 0.01"
+     ]
+    }
+   ]
+  },
+  "strike_hit": {
+   "files": [
+    "strike_hit_1.mp3",
+    "strike_hit_2.mp3",
+    "strike_hit_3.mp3"
+   ],
+   "chosen": [
+    "strike_hit_t7",
+    "strike_hit_t8",
+    "strike_hit_t5"
+   ],
+   "all": [
+    {
+     "take": "strike_hit_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_hit_t2",
+     "score": -19.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "strike_hit_t3",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_hit_t4",
+     "score": 22.46,
+     "notes": [
+      "current",
+      "dense 3.5 body 0.41 crack 0.32"
+     ]
+    },
+    {
+     "take": "strike_hit_t5",
+     "score": 22.49,
+     "notes": [
+      "current",
+      "dense 3.5 body 0.42 crack 0.31"
+     ]
+    },
+    {
+     "take": "strike_hit_t6",
+     "score": 22.39,
+     "notes": [
+      "current",
+      "dense 3.0 body 0.44 crack 0.35"
+     ]
+    },
+    {
+     "take": "strike_hit_t7",
+     "score": 22.51,
+     "notes": [
+      "current",
+      "dense 3.5 body 0.49 crack 0.24"
+     ]
+    },
+    {
+     "take": "strike_hit_t8",
+     "score": 22.5,
+     "notes": [
+      "current",
+      "dense 3.5 body 0.47 crack 0.25"
+     ]
+    },
+    {
+     "take": "strike_hit_t9",
+     "score": 22.42,
+     "notes": [
+      "current",
+      "dense 3.5 body 0.39 crack 0.29"
+     ]
+    }
+   ]
+  },
+  "strike_crit": {
+   "files": [
+    "strike_crit.mp3"
+   ],
+   "chosen": [
+    "strike_crit_t9"
+   ],
+   "all": [
+    {
+     "take": "strike_crit_t1",
+     "score": -19.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "strike_crit_t2",
+     "score": 1.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "strike_crit_t3",
+     "score": -19.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "strike_crit_t4",
+     "score": -19.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "strike_crit_t5",
+     "score": 20.11,
+     "notes": [
+      "current",
+      "dense 2.3 body 0.41 crack 0.33"
+     ]
+    },
+    {
+     "take": "strike_crit_t6",
+     "score": 20.06,
+     "notes": [
+      "current",
+      "dense 2.1 body 0.42 crack 0.34"
+     ]
+    },
+    {
+     "take": "strike_crit_t7",
+     "score": 19.77,
+     "notes": [
+      "current",
+      "dense 1.0 body 0.46 crack 0.27"
+     ]
+    },
+    {
+     "take": "strike_crit_t8",
+     "score": 20.15,
+     "notes": [
+      "current",
+      "dense 2.3 body 0.46 crack 0.27"
+     ]
+    },
+    {
+     "take": "strike_crit_t9",
+     "score": 20.29,
+     "notes": [
+      "current",
+      "dense 2.8 body 0.42 crack 0.32"
+     ]
+    }
+   ]
+  },
+  "timing_clean": {
+   "files": [
+    "timing_clean.mp3"
+   ],
+   "chosen": [
+    "timing_clean_t1"
+   ],
+   "all": [
+    {
+     "take": "timing_clean_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "timing_clean_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "timing_perfect": {
+   "files": [
+    "timing_perfect.mp3"
+   ],
+   "chosen": [
+    "timing_perfect_t4"
+   ],
+   "all": [
+    {
+     "take": "timing_perfect_t1",
+     "score": 10.84,
+     "notes": [
+      "current",
+      "reaches only -27.6 of -23 LUFS"
+     ]
+    },
+    {
+     "take": "timing_perfect_t2",
+     "score": 12.8,
+     "notes": [
+      "current",
+      "reaches only -26.6 of -23 LUFS"
+     ]
+    },
+    {
+     "take": "timing_perfect_t3",
+     "score": 13.96,
+     "notes": [
+      "current",
+      "reaches only -26.0 of -23 LUFS"
+     ]
+    },
+    {
+     "take": "timing_perfect_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "parry": {
+   "files": [
+    "parry.mp3"
+   ],
+   "chosen": [
+    "parry_t5"
+   ],
+   "all": [
+    {
+     "take": "parry_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "parry_t2",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "parry_t3",
+     "score": 19.63,
+     "notes": [
+      "current",
+      "dense 1.0 body 0.36 crack 0.61"
+     ]
+    },
+    {
+     "take": "parry_t4",
+     "score": 11.79,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.5 s)",
+      "not screened",
+      "dense 1.3 body 0.40 crack 0.54"
+     ]
+    },
+    {
+     "take": "parry_t5",
+     "score": 21.96,
+     "notes": [
+      "current",
+      "dense 1.6 body 0.44 crack 0.49"
+     ]
+    },
+    {
+     "take": "parry_t6",
+     "score": 21.69,
+     "notes": [
+      "current",
+      "dense 0.0 body 0.67 crack 0.24"
+     ]
+    }
+   ]
+  },
+  "parry_perfect": {
+   "files": [
+    "parry_perfect.mp3"
+   ],
+   "chosen": [
+    "parry_perfect_t2"
+   ],
+   "all": [
+    {
+     "take": "parry_perfect_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "parry_perfect_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "parry_perfect_t3",
+     "score": 11.0,
+     "notes": [
+      "current",
+      "centroid 181 outside 1000-12000"
+     ]
+    },
+    {
+     "take": "parry_perfect_t4",
+     "score": 17.0,
+     "notes": [
+      "current",
+      "centroid 301 outside 1000-12000"
+     ]
+    },
+    {
+     "take": "parry_perfect_t5",
+     "score": 17.0,
+     "notes": [
+      "current",
+      "centroid 158 outside 1000-12000"
+     ]
+    },
+    {
+     "take": "parry_perfect_t6",
+     "score": -11.0,
+     "notes": [
+      "current",
+      "flags:bell,chime",
+      "centroid 319 outside 1000-12000"
+     ]
+    }
+   ]
+  },
+  "guard_up": {
+   "files": [
+    "guard_up.mp3"
+   ],
+   "chosen": [
+    "guard_up_t6"
+   ],
+   "all": [
+    {
+     "take": "guard_up_t1",
+     "score": -18.0,
+     "notes": [
+      "reused",
+      "flags:electronic_beep"
+     ]
+    },
+    {
+     "take": "guard_up_t2",
+     "score": -18.0,
+     "notes": [
+      "reused",
+      "flags:electronic_beep"
+     ]
+    },
+    {
+     "take": "guard_up_t3",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "guard_up_t4",
+     "score": 12.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "guard_up_t5",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "guard_up_t6",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "hurt_hero": {
+   "files": [
+    "hurt_hero.mp3"
+   ],
+   "chosen": [
+    "hurt_hero_t3"
+   ],
+   "all": [
+    {
+     "take": "hurt_hero_t1",
+     "score": 1.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "hurt_hero_t2",
+     "score": 1.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "hurt_hero_t3",
+     "score": 21.8,
+     "notes": [
+      "current",
+      "dense 1.4 body 0.65 crack 0.08"
+     ]
+    },
+    {
+     "take": "hurt_hero_t4",
+     "score": 15.87,
+     "notes": [
+      "current",
+      "dense 1.8 body 0.61 crack 0.07"
+     ]
+    },
+    {
+     "take": "hurt_hero_t5",
+     "score": 21.51,
+     "notes": [
+      "current",
+      "dense 0.6 body 0.76 crack 0.06"
+     ]
+    },
+    {
+     "take": "hurt_hero_t6",
+     "score": 17.76,
+     "notes": [
+      "current",
+      "dense 1.4 body 0.60 crack 0.07"
+     ]
+    }
+   ]
+  },
+  "art_sun": {
+   "files": [
+    "art_sun.mp3"
+   ],
+   "chosen": [
+    "art_sun_t1"
+   ],
+   "all": [
+    {
+     "take": "art_sun_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "art_sun_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "art_tide": {
+   "files": [
+    "art_tide.mp3"
+   ],
+   "chosen": [
+    "art_tide_t1"
+   ],
+   "all": [
+    {
+     "take": "art_tide_t1",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "art_tide_t2",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "art_tide_t3",
+     "score": 6.0,
+     "notes": [
+      "retake prompt"
+     ]
+    },
+    {
+     "take": "art_tide_t4",
+     "score": 4.0,
+     "notes": [
+      "retake prompt"
+     ]
+    }
+   ]
+  },
+  "art_salt": {
+   "files": [
+    "art_salt.mp3"
+   ],
+   "chosen": [
+    "art_salt_t1"
+   ],
+   "all": [
+    {
+     "take": "art_salt_t1",
+     "score": 10.0,
+     "notes": []
+    },
+    {
+     "take": "art_salt_t2",
+     "score": 10.0,
+     "notes": []
+    }
+   ]
+  },
+  "art_mend": {
+   "files": [
+    "art_mend.mp3"
+   ],
+   "chosen": [
+    "art_mend_t6"
+   ],
+   "all": [
+    {
+     "take": "art_mend_t1",
+     "score": -16.0,
+     "notes": [
+      "reused",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "art_mend_t2",
+     "score": -16.0,
+     "notes": [
+      "reused",
+      "flags:bell,chime"
+     ]
+    },
+    {
+     "take": "art_mend_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_mend_t4",
+     "score": -6.0,
+     "notes": [
+      "current",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "art_mend_t5",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_mend_t6",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "flow_gain": {
+   "files": [
+    "flow_gain.mp3"
+   ],
+   "chosen": [
+    "flow_gain_t2"
+   ],
+   "all": [
+    {
+     "take": "flow_gain_t1",
+     "score": 9.39,
+     "notes": [
+      "current",
+      "reaches only -30.3 of -28 LUFS"
+     ]
+    },
+    {
+     "take": "flow_gain_t2",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "foe_hit": {
+   "files": [
+    "foe_hit_1.mp3",
+    "foe_hit_2.mp3"
+   ],
+   "chosen": [
+    "foe_hit_t7",
+    "foe_hit_t6"
+   ],
+   "all": [
+    {
+     "take": "foe_hit_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "foe_hit_t2",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "foe_hit_t3",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "foe_hit_t4",
+     "score": 22.69,
+     "notes": [
+      "current",
+      "dense 3.9 body 0.55 crack 0.21"
+     ]
+    },
+    {
+     "take": "foe_hit_t5",
+     "score": 22.78,
+     "notes": [
+      "current",
+      "dense 4.1 body 0.53 crack 0.24"
+     ]
+    },
+    {
+     "take": "foe_hit_t6",
+     "score": 22.84,
+     "notes": [
+      "current",
+      "dense 4.2 body 0.56 crack 0.23"
+     ]
+    },
+    {
+     "take": "foe_hit_t7",
+     "score": 23.04,
+     "notes": [
+      "current",
+      "dense 5.0 body 0.47 crack 0.33"
+     ]
+    },
+    {
+     "take": "foe_hit_t8",
+     "score": 22.49,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.43 crack 0.21"
+     ]
+    }
+   ]
+  },
+  "foe_ko": {
+   "files": [
+    "foe_ko.mp3"
+   ],
+   "chosen": [
+    "foe_ko_t5"
+   ],
+   "all": [
+    {
+     "take": "foe_ko_t1",
+     "score": 2.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "foe_ko_t2",
+     "score": 2.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "foe_ko_t3",
+     "score": 20.56,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.38 crack 0.37"
+     ]
+    },
+    {
+     "take": "foe_ko_t4",
+     "score": 20.68,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.51 crack 0.23"
+     ]
+    },
+    {
+     "take": "foe_ko_t5",
+     "score": 20.7,
+     "notes": [
+      "current",
+      "dense 3.7 body 0.57 crack 0.22"
+     ]
+    },
+    {
+     "take": "foe_ko_t6",
+     "score": 20.63,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.47 crack 0.24"
+     ]
+    }
+   ]
+  },
+  "wrackling_attack": {
+   "files": [
+    "wrackling_attack.mp3"
+   ],
+   "chosen": [
+    "wrackling_attack_t1"
+   ],
+   "all": [
+    {
+     "take": "wrackling_attack_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "wrackling_attack_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "valvekin_attack": {
+   "files": [
+    "valvekin_attack.mp3"
+   ],
+   "chosen": [
+    "valvekin_attack_t1"
+   ],
+   "all": [
+    {
+     "take": "valvekin_attack_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "valvekin_attack_t2",
+     "score": 6.0,
+     "notes": []
+    }
+   ]
+  },
+  "valvekin_scald": {
+   "files": [
+    "valvekin_scald.mp3"
+   ],
+   "chosen": [
+    "valvekin_scald_t1"
+   ],
+   "all": [
+    {
+     "take": "valvekin_scald_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "valvekin_scald_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "urnback_attack": {
+   "files": [
+    "urnback_attack.mp3"
+   ],
+   "chosen": [
+    "urnback_attack_t1"
+   ],
+   "all": [
+    {
+     "take": "urnback_attack_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "urnback_attack_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "urnback_withdraw": {
+   "files": [
+    "urnback_withdraw.mp3"
+   ],
+   "chosen": [
+    "urnback_withdraw_t1"
+   ],
+   "all": [
+    {
+     "take": "urnback_withdraw_t1",
+     "score": 10.0,
+     "notes": []
+    },
+    {
+     "take": "urnback_withdraw_t2",
+     "score": 10.0,
+     "notes": []
+    }
+   ]
+  },
+  "boss_wake": {
+   "files": [
+    "boss_wake.mp3"
+   ],
+   "chosen": [
+    "boss_wake_t1"
+   ],
+   "all": [
+    {
+     "take": "boss_wake_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "boss_wake_t2",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "boss_ram": {
+   "files": [
+    "boss_ram.mp3"
+   ],
+   "chosen": [
+    "boss_ram_t4"
+   ],
+   "all": [
+    {
+     "take": "boss_ram_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "boss_ram_t2",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "boss_ram_t3",
+     "score": 11.96,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 0.5 s)",
+      "not screened",
+      "dense 2.0 body 0.58 crack 0.10"
+     ]
+    },
+    {
+     "take": "boss_ram_t4",
+     "score": 15.84,
+     "notes": [
+      "current",
+      "dense 2.0 body 0.52 crack 0.10"
+     ]
+    },
+    {
+     "take": "boss_ram_t5",
+     "score": 11.93,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 0.5 s)",
+      "not screened",
+      "dense 2.0 body 0.54 crack 0.12"
+     ]
+    },
+    {
+     "take": "boss_ram_t6",
+     "score": 13.86,
+     "notes": [
+      "current",
+      "dense 1.7 body 0.60 crack 0.08"
+     ]
+    }
+   ]
+  },
+  "boss_vent": {
+   "files": [
+    "boss_vent.mp3"
+   ],
+   "chosen": [
+    "boss_vent_t1"
+   ],
+   "all": [
+    {
+     "take": "boss_vent_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "boss_vent_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "boss_sluice": {
+   "files": [
+    "boss_sluice.mp3"
+   ],
+   "chosen": [
+    "boss_sluice_t4"
+   ],
+   "all": [
+    {
+     "take": "boss_sluice_t1",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "boss_sluice_t2",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "boss_sluice_t3",
+     "score": 6.0,
+     "notes": [
+      "retake prompt"
+     ]
+    },
+    {
+     "take": "boss_sluice_t4",
+     "score": 6.0,
+     "notes": [
+      "retake prompt"
+     ]
+    }
+   ]
+  },
+  "boss_deluge_tick": {
+   "files": [
+    "boss_deluge_tick.mp3"
+   ],
+   "chosen": [
+    "boss_deluge_tick_t1"
+   ],
+   "all": [
+    {
+     "take": "boss_deluge_tick_t1",
+     "score": 8.0,
+     "notes": []
+    },
+    {
+     "take": "boss_deluge_tick_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "boss_deluge": {
+   "files": [
+    "boss_deluge.mp3"
+   ],
+   "chosen": [
+    "boss_deluge_t2"
+   ],
+   "all": [
+    {
+     "take": "boss_deluge_t1",
+     "score": 6.0,
+     "notes": []
+    },
+    {
+     "take": "boss_deluge_t2",
+     "score": 8.0,
+     "notes": []
+    }
+   ]
+  },
+  "surge_ready": {
+   "files": [
+    "surge_ready.mp3"
+   ],
+   "chosen": [
+    "surge_ready_t1"
+   ],
+   "all": [
+    {
+     "take": "surge_ready_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "surge_ready_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "surge_cast": {
+   "files": [
+    "surge_cast.mp3"
+   ],
+   "chosen": [
+    "surge_cast_t1"
+   ],
+   "all": [
+    {
+     "take": "surge_cast_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "surge_cast_t2",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 3.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "surge_cast_c1",
+     "score": 10.37,
+     "notes": [
+      "standin",
+      "reaches only -17.3 of -16 LUFS"
+     ]
+    }
+   ]
+  },
+  "levelup": {
+   "files": [
+    "levelup.mp3"
+   ],
+   "chosen": [
+    "levelup_t6"
+   ],
+   "all": [
+    {
+     "take": "levelup_t1",
+     "score": -14.0,
+     "notes": [
+      "reused",
+      "flags:bell,chime,melody_or_music"
+     ]
+    },
+    {
+     "take": "levelup_t2",
+     "score": -16.0,
+     "notes": [
+      "reused",
+      "flags:bell,melody_or_music"
+     ]
+    },
+    {
+     "take": "levelup_t3",
+     "score": -2.0,
+     "notes": [
+      "current",
+      "flags:melody_or_music,electronic_beep"
+     ]
+    },
+    {
+     "take": "levelup_t4",
+     "score": -6.0,
+     "notes": [
+      "current",
+      "flags:bell,chime,melody_or_music"
+     ]
+    },
+    {
+     "take": "levelup_t5",
+     "score": -4.0,
+     "notes": [
+      "current",
+      "flags:bell,chime,electronic_beep"
+     ]
+    },
+    {
+     "take": "levelup_t6",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 0.5 s)",
+      "not screened"
+     ]
+    }
+   ]
+  },
+  "victory": {
+   "files": [
+    "victory.mp3"
+   ],
+   "chosen": [
+    "victory_t1"
+   ],
+   "all": [
+    {
+     "take": "victory_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "victory_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "defeat": {
+   "files": [
+    "defeat.mp3"
+   ],
+   "chosen": [
+    "defeat_t1"
+   ],
+   "all": [
+    {
+     "take": "defeat_t1",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "defeat_t2",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "step_metal": {
+   "files": [
+    "step_metal_1.mp3",
+    "step_metal_2.mp3",
+    "step_metal_3.mp3",
+    "step_metal_4.mp3"
+   ],
+   "chosen": [
+    "step_metal_t2@1.80",
+    "step_metal_t2@3.04",
+    "step_metal_t2@3.58",
+    "step_metal_t2@4.10"
+   ],
+   "all": [
+    {
+     "take": "step_metal_t1@0.04",
+     "score": -13.05,
+     "notes": [
+      "current",
+      "L-48.0 C480"
+     ]
+    },
+    {
+     "take": "step_metal_t1@0.74",
+     "score": 8.23,
+     "notes": [
+      "current",
+      "centroid 270 outside 300-9000",
+      "L-36.5 C270"
+     ]
+    },
+    {
+     "take": "step_metal_t1@1.41",
+     "score": 6.39,
+     "notes": [
+      "current",
+      "centroid 232 outside 300-9000",
+      "L-40.7 C232"
+     ]
+    },
+    {
+     "take": "step_metal_t1@2.08",
+     "score": 8.27,
+     "notes": [
+      "current",
+      "centroid 274 outside 300-9000",
+      "L-35.6 C274"
+     ]
+    },
+    {
+     "take": "step_metal_t1@2.81",
+     "score": 6.91,
+     "notes": [
+      "current",
+      "centroid 263 outside 300-9000",
+      "L-40.3 C263"
+     ]
+    },
+    {
+     "take": "step_metal_t1@3.45",
+     "score": 11.63,
+     "notes": [
+      "current",
+      "L-36.7 C349"
+     ]
+    },
+    {
+     "take": "step_metal_t1@4.15",
+     "score": 10.74,
+     "notes": [
+      "current",
+      "L-38.6 C383"
+     ]
+    },
+    {
+     "take": "step_metal_t2@0.10",
+     "score": 8.7,
+     "notes": [
+      "current",
+      "L-27.0 C740"
+     ]
+    },
+    {
+     "take": "step_metal_t2@0.70",
+     "score": 9.5,
+     "notes": [
+      "current",
+      "centroid 268 outside 300-9000",
+      "L-33.5 C268"
+     ]
+    },
+    {
+     "take": "step_metal_t2@1.23",
+     "score": 11.74,
+     "notes": [
+      "current",
+      "L-33.6 C552"
+     ]
+    },
+    {
+     "take": "step_metal_t2@1.80",
+     "score": 13.11,
+     "notes": [
+      "current",
+      "L-38.0 C309"
+     ]
+    },
+    {
+     "take": "step_metal_t2@2.46",
+     "score": 12.2,
+     "notes": [
+      "current",
+      "L-35.0 C551"
+     ]
+    },
+    {
+     "take": "step_metal_t2@3.04",
+     "score": 12.95,
+     "notes": [
+      "current",
+      "L-34.1 C383"
+     ]
+    },
+    {
+     "take": "step_metal_t2@3.58",
+     "score": 12.59,
+     "notes": [
+      "current",
+      "L-32.2 C318"
+     ]
+    },
+    {
+     "take": "step_metal_t2@4.10",
+     "score": 12.25,
+     "notes": [
+      "current",
+      "L-37.6 C510"
+     ]
+    }
+   ]
+  },
+  "core_get": {
+   "files": [
+    "core_get.mp3"
+   ],
+   "chosen": [
+    "core_get_t5"
+   ],
+   "all": [
+    {
+     "take": "core_get_t1",
+     "score": -10.0,
+     "notes": [
+      "reused",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "core_get_t2",
+     "score": 8.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "core_get_t3",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 2.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "core_get_t4",
+     "score": -6.0,
+     "notes": [
+      "current",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "core_get_t5",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "core_get_t6",
+     "score": -2.0,
+     "notes": [
+      "current",
+      "flags:bell"
+     ]
+    }
+   ]
+  },
+  "aid_heal": {
+   "files": [
+    "aid_heal.mp3"
+   ],
+   "chosen": [
+    "aid_heal_t3"
+   ],
+   "all": [
+    {
+     "take": "aid_heal_t1",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "aid_heal_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "aid_heal_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "aid_heal_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "core_shutdown": {
+   "files": [
+    "core_shutdown.mp3"
+   ],
+   "chosen": [
+    "core_shutdown_t1"
+   ],
+   "all": [
+    {
+     "take": "core_shutdown_t1",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "core_shutdown_t2",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "core_shutdown_c1",
+     "score": 11.0,
+     "notes": [
+      "standin"
+     ]
+    }
+   ]
+  },
+  "battle_wipe": {
+   "files": [
+    "battle_wipe.mp3"
+   ],
+   "chosen": [
+    "battle_wipe_t3"
+   ],
+   "all": [
+    {
+     "take": "battle_wipe_t1",
+     "score": 0.0,
+     "notes": [
+      "reused",
+      "screen ignored: the model did not hear the clip (said 2.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "battle_wipe_t2",
+     "score": 0.0,
+     "notes": [
+      "reused",
+      "screen ignored: the model did not hear the clip (said 2.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "battle_wipe_t3",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.5 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "battle_wipe_t4",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 2.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "battle_wipe_t5",
+     "score": -2.0,
+     "notes": [
+      "current",
+      "flags:bell"
+     ]
+    },
+    {
+     "take": "battle_wipe_t6",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.5 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "battle_wipe_c1",
+     "score": 3.0,
+     "notes": [
+      "standin",
+      "screen ignored: the model did not hear the clip (said 2.0 s)"
+     ]
+    }
+   ]
+  },
+  "art_fire": {
+   "files": [
+    "art_fire.mp3"
+   ],
+   "chosen": [
+    "art_fire_t8"
+   ],
+   "all": [
+    {
+     "take": "art_fire_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "art_fire_t2",
+     "score": 0.0,
+     "notes": [
+      "reused",
+      "screen ignored: the model did not hear the clip (said 0.5 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "art_fire_t3",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "art_fire_t4",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "art_fire_t5",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_fire_t6",
+     "score": -16.0,
+     "notes": [
+      "reused",
+      "flags:other_banned"
+     ]
+    },
+    {
+     "take": "art_fire_t7",
+     "score": 8.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_fire_t8",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_fire_t9",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_fire_t10",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_fire_t11",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_fire_t12",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "art_wind": {
+   "files": [
+    "art_wind.mp3"
+   ],
+   "chosen": [
+    "art_wind_t3"
+   ],
+   "all": [
+    {
+     "take": "art_wind_t1",
+     "score": 8.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_wind_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_wind_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_wind_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "art_frost": {
+   "files": [
+    "art_frost.mp3"
+   ],
+   "chosen": [
+    "art_frost_t3"
+   ],
+   "all": [
+    {
+     "take": "art_frost_t1",
+     "score": -1.06,
+     "notes": [
+      "reused",
+      "reaches only -21.5 of -20 LUFS"
+     ]
+    },
+    {
+     "take": "art_frost_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_frost_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_frost_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "trooper_attack": {
+   "files": [
+    "trooper_attack.mp3"
+   ],
+   "chosen": [
+    "trooper_attack_t1"
+   ],
+   "all": [
+    {
+     "take": "trooper_attack_t1",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_attack_t2",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_attack_c1",
+     "score": 11.0,
+     "notes": [
+      "standin"
+     ]
+    }
+   ]
+  },
+  "drone_attack": {
+   "files": [
+    "drone_attack.mp3"
+   ],
+   "chosen": [
+    "drone_attack_t3"
+   ],
+   "all": [
+    {
+     "take": "drone_attack_t1",
+     "score": 2.4,
+     "notes": [
+      "reused",
+      "reaches only -22.8 of -22 LUFS"
+     ]
+    },
+    {
+     "take": "drone_attack_t2",
+     "score": 2.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_attack_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_attack_t4",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 1.5 s)",
+      "not screened"
+     ]
+    }
+   ]
+  },
+  "drone_burn": {
+   "files": [
+    "drone_burn.mp3"
+   ],
+   "chosen": [
+    "drone_burn_t3"
+   ],
+   "all": [
+    {
+     "take": "drone_burn_t1",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_burn_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_burn_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_burn_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "crawler_attack": {
+   "files": [
+    "crawler_attack.mp3"
+   ],
+   "chosen": [
+    "crawler_attack_t7"
+   ],
+   "all": [
+    {
+     "take": "crawler_attack_t1",
+     "score": 1.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "crawler_attack_t2",
+     "score": 0.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "crawler_attack_t3",
+     "score": 1.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "crawler_attack_t4",
+     "score": 1.0,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "crawler_attack_t5",
+     "score": 16.15,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.18 crack 0.69"
+     ]
+    },
+    {
+     "take": "crawler_attack_t6",
+     "score": 16.33,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.27 crack 0.53"
+     ]
+    },
+    {
+     "take": "crawler_attack_t7",
+     "score": 18.25,
+     "notes": [
+      "current",
+      "dense 3.1 body 0.37 crack 0.45"
+     ]
+    },
+    {
+     "take": "crawler_attack_t8",
+     "score": 16.37,
+     "notes": [
+      "current",
+      "dense 4.0 body 0.29 crack 0.55"
+     ]
+    }
+   ]
+  },
+  "crawler_guard": {
+   "files": [
+    "crawler_guard.mp3"
+   ],
+   "chosen": [
+    "crawler_guard_t3"
+   ],
+   "all": [
+    {
+     "take": "crawler_guard_t1",
+     "score": 6.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "crawler_guard_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "crawler_guard_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "crawler_guard_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "boss_shutters": {
+   "files": [
+    "boss_shutters.mp3"
+   ],
+   "chosen": [
+    "boss_shutters_t1"
+   ],
+   "all": [
+    {
+     "take": "boss_shutters_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "boss_shutters_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "boss_overload_tick": {
+   "files": [
+    "boss_overload_tick.mp3"
+   ],
+   "chosen": [
+    "boss_overload_tick_t1"
+   ],
+   "all": [
+    {
+     "take": "boss_overload_tick_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "boss_overload_tick_t2",
+     "score": -11.0,
+     "notes": [
+      "current",
+      "flags:other_banned",
+      "centroid 11937 outside 60-4000"
+     ]
+    },
+    {
+     "take": "boss_overload_tick_t3",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 3.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "boss_overload_tick_t4",
+     "score": 10.0,
+     "notes": [
+      "current",
+      "screen ignored: the model did not hear the clip (said 3.0 s)",
+      "not screened"
+     ]
+    },
+    {
+     "take": "boss_overload_tick_c1",
+     "score": 3.0,
+     "notes": [
+      "standin",
+      "screen ignored: the model did not hear the clip (said 3 s)"
+     ]
+    }
+   ]
+  },
+  "boss_overload": {
+   "files": [
+    "boss_overload.mp3"
+   ],
+   "chosen": [
+    "boss_overload_t4"
+   ],
+   "all": [
+    {
+     "take": "boss_overload_t1",
+     "score": 8.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "boss_overload_t2",
+     "score": -16.0,
+     "notes": [
+      "reused",
+      "flags:other_banned"
+     ]
+    },
+    {
+     "take": "boss_overload_t3",
+     "score": 15.79,
+     "notes": [
+      "current",
+      "reaches only -16.1 of -15 LUFS"
+     ]
+    },
+    {
+     "take": "boss_overload_t4",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "trooper_burst": {
+   "files": [
+    "trooper_burst_1.mp3",
+    "trooper_burst_2.mp3",
+    "trooper_burst_3.mp3"
+   ],
+   "chosen": [
+    "trooper_burst_t3",
+    "trooper_burst_t4",
+    "trooper_burst_t6"
+   ],
+   "all": [
+    {
+     "take": "trooper_burst_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_burst_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_burst_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_burst_t4",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_burst_t5",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_burst_t6",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "trooper_aimed": {
+   "files": [
+    "trooper_aimed_1.mp3",
+    "trooper_aimed_2.mp3"
+   ],
+   "chosen": [
+    "trooper_aimed_t1",
+    "trooper_aimed_t4"
+   ],
+   "all": [
+    {
+     "take": "trooper_aimed_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_aimed_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_aimed_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "trooper_aimed_t4",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "drone_shot": {
+   "files": [
+    "drone_shot_1.mp3",
+    "drone_shot_2.mp3",
+    "drone_shot_3.mp3"
+   ],
+   "chosen": [
+    "drone_shot_t7",
+    "drone_shot_t12",
+    "drone_shot_t13"
+   ],
+   "all": [
+    {
+     "take": "drone_shot_t1",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t2",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t3",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t4",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t5",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t6",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "drone_shot_t7",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t8",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t9",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t10",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t11",
+     "score": 16.14,
+     "notes": [
+      "current",
+      "reaches only -25.9 of -24 LUFS"
+     ]
+    },
+    {
+     "take": "drone_shot_t12",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t13",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "drone_shot_t14",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "ricochet": {
+   "files": [
+    "ricochet_1.mp3",
+    "ricochet_2.mp3",
+    "ricochet_3.mp3"
+   ],
+   "chosen": [
+    "ricochet_t3",
+    "ricochet_t4",
+    "ricochet_t5"
+   ],
+   "all": [
+    {
+     "take": "ricochet_t1",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ricochet_t2",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ricochet_t3",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ricochet_t4",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ricochet_t5",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "ricochet_t6",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "gun_aim": {
+   "files": [
+    "gun_aim.mp3"
+   ],
+   "chosen": [
+    "gun_aim_t1"
+   ],
+   "all": [
+    {
+     "take": "gun_aim_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "gun_aim_t2",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "cases": {
+   "files": [
+    "cases.mp3"
+   ],
+   "chosen": [
+    "cases_t1"
+   ],
+   "all": [
+    {
+     "take": "cases_t1",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "cases_t2",
+     "score": 18.0,
+     "notes": [
+      "current"
+     ]
+    }
+   ]
+  },
+  "bullet_hit": {
+   "files": [
+    "bullet_hit.mp3"
+   ],
+   "chosen": [
+    "bullet_hit_t6"
+   ],
+   "all": [
+    {
+     "take": "bullet_hit_t1",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "bullet_hit_t2",
+     "score": 2.5,
+     "notes": [
+      "reused",
+      "screened against an earlier prompt"
+     ]
+    },
+    {
+     "take": "bullet_hit_t3",
+     "score": 18.18,
+     "notes": [
+      "current",
+      "reaches only -21.7 of -20 LUFS",
+      "dense 0.0 body 0.56 crack 0.23"
+     ]
+    },
+    {
+     "take": "bullet_hit_t4",
+     "score": 21.54,
+     "notes": [
+      "current",
+      "dense 0.4 body 0.53 crack 0.18"
+     ]
+    },
+    {
+     "take": "bullet_hit_t5",
+     "score": 22.48,
+     "notes": [
+      "current",
+      "dense 3.3 body 0.44 crack 0.35"
+     ]
+    },
+    {
+     "take": "bullet_hit_t6",
+     "score": 22.83,
+     "notes": [
+      "current",
+      "dense 4.2 body 0.65 crack 0.19"
+     ]
+    }
+   ]
+  },
+  "art_volt": {
+   "files": [
+    "art_volt_1.mp3",
+    "art_volt_2.mp3"
+   ],
+   "chosen": [
+    "art_volt_c2",
+    "art_volt_c3"
+   ],
+   "all": [
+    {
+     "take": "art_volt_t1",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t2",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t3",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t4",
+     "score": 6.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t5",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t6",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t7",
+     "score": 4.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t8",
+     "score": 10.0,
+     "notes": [
+      "reused"
+     ]
+    },
+    {
+     "take": "art_volt_t9",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t10",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t11",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t12",
+     "score": 16.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t13",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t14",
+     "score": 12.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t15",
+     "score": 20.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_t16",
+     "score": 14.0,
+     "notes": [
+      "current"
+     ]
+    },
+    {
+     "take": "art_volt_c1",
+     "score": 3.0,
+     "notes": [
+      "standin"
+     ]
+    },
+    {
+     "take": "art_volt_c2",
+     "score": 3.0,
+     "notes": [
+      "standin"
+     ]
+    },
+    {
+     "take": "art_volt_c3",
+     "score": 3.0,
+     "notes": [
+      "standin"
+     ]
+    },
+    {
+     "take": "art_volt_c4",
+     "score": 3.0,
+     "notes": [
+      "standin"
+     ]
+    }
+   ]
+  }
+ },
+ "music": {
+  "field": {
+   "take": "field_t9",
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [
+     "2797 Hz -4.0 dB Q12 (peak +25.1 dB)",
+     "2643 Hz -4.0 dB Q12 (peak +20.0 dB)",
+     "3268 Hz -4.0 dB Q12 (peak +19.2 dB)"
+    ]
+   },
+   "start": 130560,
+   "end": 5302370,
+   "score": 0.902,
+   "sim": 0.687,
+   "onset_corr": 1.022,
+   "level_diff_db": 0.28,
+   "onset_refine_ms": -1.8,
+   "wave_refine_ms": 3.99,
+   "wave_corr": 0.528,
+   "frame_nudge": 0,
+   "xfade_rho": 0.329,
+   "loop_s": 117.275,
+   "start_s": 2.961,
+   "end_s": 120.235,
+   "engine_xf_s": 3.0,
+   "file_s": 120.275,
+   "true_peak": -2.48
+  },
+  "battle": {
+   "take": "battle_t10",
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [
+     "2643 Hz -4.0 dB Q12 (peak +9.1 dB)",
+     "2350 Hz -3.4 dB Q12 (peak +6.4 dB)",
+     "2202 Hz -3.3 dB Q12 (peak +6.3 dB)"
+    ]
+   },
+   "start": 2803200,
+   "end": 6145494,
+   "score": 0.924,
+   "sim": 0.715,
+   "onset_corr": 0.853,
+   "level_diff_db": 0.06,
+   "onset_refine_ms": 1.1,
+   "wave_refine_ms": -2.09,
+   "wave_corr": 0.182,
+   "frame_nudge": 0,
+   "xfade_rho": 0.101,
+   "loop_s": 75.789,
+   "start_s": 63.565,
+   "end_s": 139.354,
+   "engine_xf_s": 3.0,
+   "file_s": 78.789,
+   "true_peak": -2.26
+  },
+  "boss": {
+   "take": "boss_t10",
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [
+     "2097 Hz -4.0 dB Q12 (peak +11.5 dB)",
+     "3147 Hz -4.0 dB Q12 (peak +10.5 dB)",
+     "2619 Hz -3.4 dB Q12 (peak +6.4 dB)"
+    ]
+   },
+   "start": 457216,
+   "end": 4690645,
+   "score": 0.848,
+   "sim": 0.641,
+   "onset_corr": 0.962,
+   "level_diff_db": 0.26,
+   "onset_refine_ms": -4.7,
+   "wave_refine_ms": -2.11,
+   "wave_corr": 0.096,
+   "frame_nudge": 0,
+   "xfade_rho": 0.058,
+   "loop_s": 95.996,
+   "start_s": 10.368,
+   "end_s": 106.364,
+   "engine_xf_s": 3.0,
+   "file_s": 98.996,
+   "true_peak": -3.38
+  },
+  "title": {
+   "take": "title_t7",
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [
+     "2353 Hz -4.0 dB Q12 (peak +17.0 dB)",
+     "3529 Hz -4.0 dB Q12 (peak +15.5 dB)",
+     "2643 Hz -4.0 dB Q12 (peak +14.7 dB)"
+    ]
+   },
+   "start": 1196032,
+   "end": 4722976,
+   "score": 0.816,
+   "sim": 0.822,
+   "onset_corr": 0.188,
+   "level_diff_db": 0.56,
+   "onset_refine_ms": -19.2,
+   "wave_refine_ms": 2.49,
+   "wave_corr": 0.375,
+   "frame_nudge": 0,
+   "xfade_rho": 0.3,
+   "loop_s": 79.976,
+   "start_s": 27.121,
+   "end_s": 107.097,
+   "engine_xf_s": 3.0,
+   "file_s": 82.976,
+   "true_peak": -4.41
+  },
+  "victory": {
+   "take": "victory_t10",
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [
+     "2498 Hz -4.0 dB Q12 (peak +9.7 dB)",
+     "3690 Hz -4.0 dB Q12 (peak +8.2 dB)",
+     "2134 Hz -4.0 dB Q12 (peak +7.4 dB)"
+    ]
+   },
+   "dur": 8.82,
+   "true_peak": -3.17
+  }
+ },
+ "amb": {
+  "amb_field": {
+   "source": "amb_field_t6 + 11 s of amb_field_t5 (from 8 s), level-matched",
+   "raw_seam": {
+    "jump_ratio": 1.63,
+    "rms_before_db": -41.1,
+    "rms_after_db": -41.3,
+    "lufs400_before": -38.8,
+    "lufs400_after": -39.1,
+    "flux_z": -0.59,
+    "flux_pct_rank": 0.27
+   },
+   "flags": [],
+   "period_s": 38.0,
+   "file_s": 40.0,
+   "engine_xf_s": 2.0,
+   "eq": {
+    "shelf": "-4.0 dB above 3500 Hz",
+    "cuts": [],
+    "lowpass": 3500.0
+   },
+   "inner_join_s": 28.5
+  }
+ }
+}

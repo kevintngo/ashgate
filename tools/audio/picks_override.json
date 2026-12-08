@@ -1,0 +1,67 @@
+{
+  "sfx": {
+    "art_mend": [
+      "art_mend_t6"
+    ],
+    "sign_read": [
+      "sign_read_t4"
+    ],
+    "guard_up": [
+      "guard_up_t6"
+    ],
+    "trooper_burst": [
+      "trooper_burst_t3",
+      "trooper_burst_t4",
+      "trooper_burst_t6"
+    ],
+    "trooper_aimed": [
+      "trooper_aimed_t1",
+      "trooper_aimed_t4"
+    ],
+    "drone_shot": [
+      "drone_shot_t7",
+      "drone_shot_t12",
+      "drone_shot_t13"
+    ],
+    "ricochet": [
+      "ricochet_t3",
+      "ricochet_t4",
+      "ricochet_t5"
+    ],
+    "gun_aim": [
+      "gun_aim_t1"
+    ],
+    "cases": [
+      "cases_t1"
+    ],
+    "art_fire": [
+      "art_fire_t8"
+    ],
+    "art_volt": [
+      "art_volt_c2",
+      "art_volt_c3"
+    ],
+    "parry_perfect": [
+      "parry_perfect_t2"
+    ]
+  },
+  "music": {
+    "title": "title_t7",
+    "field": "field_t9",
+    "battle": "battle_t10",
+    "boss": "boss_t10",
+    "victory": "victory_t10"
+  },
+  "_notes": {
+    "amb/amb_field": "fifth round: the t4+t3 bed was heard as hissy with a repetitive metallic drip; t6 + 11 s of t5 (hum and wind only), low-passed at 3.5 kHz with the generator's steady pure tones notched, replaces it.",
+    "sfx/art_mend": "fourth round: t3 (breathy swell) scored best on the single Pro screen but a five-vote Pro bell panel heard a synth chime in it (3/5); t6 (toneless retake) drew 0/4 trusted bell votes and match 5, so it is chosen by hand.",
+    "sfx/bell_panel": "fourth round: the single Pro screen flagged a bell in every battle_wipe take and in strike_crit t1/t3/t4, but its prompt carries the brief ('a bright metallic ring'); a neutral five-vote Pro bell panel (tools/audio/screen/panel/bell_w4c) heard no bell in any of them (0/5 each).",
+    "sfx/sign_read": "fourth round: t1 and t2 (steel-plate ticks) were heard as a small bell or ding by most votes of a five-vote Pro banned-list panel; of the two dull-knock retakes, t4 drew 0/5 (t3 4/5), so it is chosen by hand.",
+    "sfx/guard_up": "fourth round: the raw t3 drew 0/5 banned votes, but the shipped (trimmed, limited) file drew 5/5 ('bell-like ringing tone') twice, also with limit_db 1; it has a 560 Hz partial. The last retry (no metal) gave t5/t6 with no tonal partial at all, 0/4 banned votes each in shipped form; t6 is the louder of the two. It is a dark thump (centroid ~90 Hz).",
+    "music/fifth_round": "fifth round (less annoying): title t6, field t5, battle t8, boss t9 (low shelf), victory t7; the fourth-round files and manifest are kept in art-src/audio/_shipped_w4/ for a revert.",
+    "music/battle": "fifth round battle fix: t5/t6 (prompt mode) and t7 (composition plan with low brass stabs) all drew 2 of 3 'irritating' votes (a synth lead, then synth brass, and two votes heard the Imperial March in t7); t8 (composition plan: low hand drums, plucked upright bass, muted baritone guitar riff, no brass, no lead) drew 1 of 3 and is shipped.",
+    "sixth round": "gunfire picked on the sfx_real pro3 panel (tools/audio/screen/panel/w6_raw): three-shot bursts with no harsh votes; aimed t1 (deepest, longest tail) and t4 (no harsh votes); drone t7/t12/t13 (most realistic with no harsh votes; takes 1-6 used the drone text and were heard as synthetic, t5 as a laser); ricochet t3/t4/t5 (t1 heard as ringing, t2 had a ringing sustain on the first screen); art_fire t8, low-passed at 7 kHz (a neutral panel heard it unfiltered as a small firework; filtered 1 banned vote of 5; realism 4/4/4 and 4/4/2)",
+    "art_volt": "sixth round: compose.py stand-ins (crackle part + generated thunder crack, crack onset at 0.40 s). c2 (lead t1 + crack t9) and c3 (lead t3 + crack t2): realism 4/4/4 and 4/5/4, harsh 1 of 3 each; a neutral panel heard all four composites as thunder, nothing banned (tools/audio/screen/panel/w6_volt). c4 had 2 of 3 harsh votes; c1 and c4 share the t13 crack, which could not reach its level without saturation."
+  },
+  "amb": {}
+}
