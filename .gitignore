@@ -1,5 +1,5 @@
 node_modules/
-dist/
+/dist/
 .DS_Store
 .vite/
 __pycache__/
@@ -8,8 +8,8 @@ __pycache__/
 *.blend@
 test-results/
 playwright-report/
-art-src/
-trailer/
+/art-src/
+/trailer/
 concept/*.png
 tools/audio/screen/
 tools/specs/.uploads.json
