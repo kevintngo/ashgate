@@ -14,10 +14,9 @@ const add = (take, from, len, rect, note, extra = {}) => {
 };
 const hit = (take, at, before, after, unit, rect, note, extra) => add(take, at - before * unit, (before + after) * unit, rect, note, extra);
 
-add('e', 0.8, 8 * B1, FULL, 'she runs the dock and climbs to the coolant deck');
-add('e', 6.9, 6 * B1, FULL, 'past the pools and up the stairs');
-add('b2', 2.6, 5 * B1, [0.1, 0.1, 0.8], 'the condenser row');
-add('b2', 8.28, 4 * B1, [0.15, 0.15, 0.7], 'crate: Frost Core');
+add('e', 0.8, 12 * B1, FULL, 'she runs the dock and climbs to the coolant deck');
+add('e', 6.9, 10 * B1, FULL, 'past the pools and up the stairs');
+add('b2', 0.6, 6 * B1, [0.1, 0.1, 0.8], 'the condenser row');
 add('b2', 10.1, 3 * B1, [0.1, 0.12, 0.8], 'on to the patrol');
 hit('b2', 20.37, 2, 3, B1, [0, 0, 0.833], 'Drone burner, parried');
 hit('b2', 29.44, 6, 4, B1, FULL, 'Arts, Arc: lightning takes the first Drone', { tail: 0.3 });

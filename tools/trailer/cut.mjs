@@ -174,7 +174,7 @@ const gainDb = target - before.I;
 console.log(`mix ${wavSeconds(mixWav).toFixed(2)}s, ${before.I} LUFS, true peak ${before.peak} dBFS, applying ${gainDb.toFixed(2)} dB`);
 
 const outFile = path.join(outDir, `${outName}${draft ? '-draft' : ''}.mp4`);
-const enc = draft ? ['-preset', 'veryfast', '-crf', '23'] : ['-preset', 'slow', '-crf', '16', '-maxrate', '40M', '-bufsize', '80M'];
+const enc = draft ? ['-preset', 'veryfast', '-crf', '23'] : ['-preset', 'slow', '-crf', '19', '-maxrate', '14M', '-bufsize', '28M'];
 run('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-i', mixWav, '-map', '0:v', '-map', '1:a', '-af', `volume=${gainDb.toFixed(2)}dB,alimiter=limit=0.84:attack=2:release=50:level=disabled`, '-c:v', 'libx264', ...enc, '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-r', String(FPS), '-g', '120', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', '-t', total.toFixed(4), outFile], { stdio: ['ignore', 'inherit', 'inherit'], encoding: undefined });
 
 const info = spawnSync('afinfo', [outFile], { encoding: 'utf8' }).stdout;
