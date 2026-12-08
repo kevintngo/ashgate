@@ -13,7 +13,9 @@ const ui = document.getElementById('ui') as HTMLElement;
 bindUiScale();
 bindFullscreenKey();
 const app = new App(canvas, ui);
-app.boot().catch((e: unknown) => {
+const boot = document.getElementById('boot');
+app.boot().then(() => boot?.remove()).catch((e: unknown) => {
+  boot?.remove();
   console.error(e);
   ui.textContent = '';
   const p = document.createElement('p');

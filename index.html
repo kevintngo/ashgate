@@ -35,7 +35,17 @@
     <div id="app">
       <canvas id="view"></canvas>
       <div id="ui"></div>
+      <div id="boot" role="status" style="position:fixed;inset:0;display:grid;place-content:center;gap:14px;justify-items:center;background:#06080d;color:#f1ece4;font:500 16px/1.4 system-ui,sans-serif;z-index:10">
+        <span style="font-size:28px;letter-spacing:.02em">Ashgate</span>
+        <span id="boot-note" style="color:#b3bcc8">Loading…</span>
+      </div>
     </div>
+    <script>
+      setTimeout(function () {
+        var n = document.getElementById('boot-note');
+        if (n) n.textContent = 'Still loading. If nothing appears, reload the page or try another browser.';
+      }, 15000);
+    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
